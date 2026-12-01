@@ -1,0 +1,119 @@
+import { Keypair, StrKey, scValToNative, type xdr } from "@stellar/stellar-sdk";
+import { describe, expect, it } from "vitest";
+import {
+  diagnoseAddLiquidity,
+  diagnoseLpTransfer,
+  diagnoseRemoveLiquidity,
+  diagnoseSwap,
+  isAuthorized,
+} from "../src/authorization.js";
+
+const cid = () => StrKey.encodeContract(Keypair.random().rawPublicKey());
+const acct = () => Keypair.random().publicKey();
+const POOL = cid();
+const RWA = cid();
+const USD = cid();
+const HOOK = cid();
+
+// per token, who the issuer has authorized
+function world(cleared: Record<string, string[]>, poolIsCleared = true, hookHasView = true) {
+  return {
+    async call(contract: string, method: string, args: xdr.ScVal[] = []) {
+      if (method === "config") {
+        return { token_a: RWA, token_b: USD, lp_token: cid(), hook: HOOK, fee_bps: 30 };
+      }
+      if (method === "authorized") {
+        return (cleared[contract] ?? []).includes(String(scValToNative(args[0]!)));
+      }
+      if (method === "pool_cleared") {
+        if (!hookHasView) throw new Error("no such function");
+        return poolIsCleared;
+      }
+      throw new Error(`unexpected read ${method}`);
+    },
+  };
+}
+
+describe("isAuthorized", () => {
+  it("reads the asset contract's list", async () => {
+    const ok = acct();
+    const r = world({ [RWA]: [ok] });
+    expect(await isAuthorized(r as never, RWA, ok)).toBe(true);
+    expect(await isAuthorized(r as never, RWA, acct())).toBe(false);
+  });
+});
+
+describe("diagnoseSwap", () => {
+  it("passes for a cleared sender and recipient", async () => {
+    const bob = acct();
+    const r = world({ [USD]: [bob], [RWA]: [bob] });
+    const d = await diagnoseSwap(r as never, POOL, { sender: bob, recipient: bob, tokenIn: USD });
+    expect(d).toEqual({ ok: true, problems: [] });
+  });
+
+  it("only asks the sender about what they pay with and the recipient about what they get", async () => {
+    const bob = acct();
+    const mallory = acct();
+    // bob is cleared on usd only, mallory on nothing
+    const r = world({ [USD]: [bob] });
+    const d = await diagnoseSwap(r as never, POOL, { sender: bob, recipient: mallory, tokenIn: USD });
+    expect(d.ok).toBe(false);
+    expect(d.problems.map((p) => [p.code, p.address, p.token])).toEqual([
+      ["RECIPIENT_NOT_AUTHORIZED", mallory, RWA],
+    ]);
+
+    const d2 = await diagnoseSwap(r as never, POOL, { sender: mallory, recipient: bob, tokenIn: RWA });
+    // bob is cleared on usd, so receiving usd is fine, mallory paying rwa is not
+    expect(d2.problems.map((p) => p.code)).toEqual(["SENDER_NOT_AUTHORIZED"]);
+  });
+
+  it("flags a foreign token and a pool still waiting for the issuer", async () => {
+    const bob = acct();
+    const r = world({ [USD]: [bob], [RWA]: [bob] }, false);
+    expect(
+      (await diagnoseSwap(r as never, POOL, { sender: bob, recipient: bob, tokenIn: cid() })).problems[0]
+        ?.code,
+    ).toBe("UNKNOWN_TOKEN");
+    const d = await diagnoseSwap(r as never, POOL, { sender: bob, recipient: bob, tokenIn: USD });
+    expect(d.problems.map((p) => p.code)).toEqual(["POOL_NOT_CLEARED"]);
+  });
+
+  it("stays quiet about the pool when the hook has no pool_cleared view", async () => {
+    const bob = acct();
+    const r = world({ [USD]: [bob], [RWA]: [bob] }, false, false);
+    expect((await diagnoseSwap(r as never, POOL, { sender: bob, recipient: bob, tokenIn: USD })).ok).toBe(
+      true,
+    );
+  });
+});
+
+describe("liquidity and shares", () => {
+  it("deposit and withdrawal need both parties cleared on both assets", async () => {
+    const alice = acct();
+    const mallory = acct();
+    const r = world({ [RWA]: [alice], [USD]: [alice] });
+
+    expect(
+      (await diagnoseAddLiquidity(r as never, POOL, { provider: alice, lpRecipient: alice })).ok,
+    ).toBe(true);
+    const d = await diagnoseAddLiquidity(r as never, POOL, { provider: alice, lpRecipient: mallory });
+    expect(d.problems.map((p) => [p.code, p.token])).toEqual([
+      ["RECIPIENT_NOT_AUTHORIZED", RWA],
+      ["RECIPIENT_NOT_AUTHORIZED", USD],
+    ]);
+
+    const w = await diagnoseRemoveLiquidity(r as never, POOL, { owner: mallory, recipient: alice });
+    expect(w.problems.every((p) => p.code === "SENDER_NOT_AUTHORIZED")).toBe(true);
+    expect(w.problems).toHaveLength(2);
+  });
+
+  it("an lp transfer to an uncleared wallet is blocked even though no asset moves", async () => {
+    const alice = acct();
+    const mallory = acct();
+    const r = world({ [RWA]: [alice], [USD]: [alice] });
+    const d = await diagnoseLpTransfer(r as never, POOL, { from: alice, to: mallory });
+    expect(d.ok).toBe(false);
+    expect(d.problems[0]?.message).toContain("recipient");
+    expect((await diagnoseLpTransfer(r as never, POOL, { from: alice, to: alice })).ok).toBe(true);
+  });
+});
