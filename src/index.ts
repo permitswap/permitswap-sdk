@@ -6,3 +6,4 @@ export * from "./reader.js";
 export * from "./views.js";
 export * from "./tx.js";
 export * from "./pool.js";
+export * from "./factory.js";
