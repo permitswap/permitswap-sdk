@@ -10,3 +10,4 @@ export * from "./factory.js";
 export * from "./authorization.js";
 export * from "./issuer.js";
 export * from "./router.js";
+export * from "./deploy.js";

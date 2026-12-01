@@ -87,13 +87,14 @@ function text(input: unknown): string {
 // A failed simulation from the rpc carries diagnostic events. The error event
 // names the contract that failed, which the message alone does not. Read off
 // stellar-sdk 17 against the public testnet rpc: event.body.v0.topics is
-// [error, {contractCode}] and event.contractId is the raw 32 bytes.
+// [error, {contractCode}] with the symbol as an XdrString and event.contractId is the raw 32 bytes.
 function fromEvent(e: unknown): ParsedContractError | undefined {
   const wrapped = e as { toXdrObject?: () => unknown } | null;
   const obj = typeof wrapped?.toXdrObject === "function" ? wrapped.toXdrObject() : e;
   const ev = (obj as { event?: Record<string, any> } | null)?.event;
   const topics: any[] | undefined = ev?.["body"]?.v0?.topics;
-  if (!Array.isArray(topics) || topics[0]?.sym !== "error") return undefined;
+  // symbols come back as XdrString objects, not plain strings
+  if (!Array.isArray(topics) || String(topics[0]?.sym) !== "error") return undefined;
   const code = topics[1]?.error?.contractCode;
   if (typeof code !== "number") return undefined;
   const id = ev?.["contractId"];
@@ -167,8 +168,9 @@ export type KnownContracts = Partial<Record<ContractName, string>>;
 /**
  * Turns a failed simulation or transaction into a typed error. If the
  * diagnostics name the failing contract and it is one of `known`, the result
- * is exact. Otherwise the first candidate wins and the rest stay on
- * `candidates` for the caller to inspect.
+ * is exact. If they name some other contract and `known` is set, the error is
+ * not ours and this returns undefined. With no way to tell, the first
+ * candidate wins and the rest stay on `candidates` for the caller to inspect.
  */
 export function classifyError(
   input: unknown,
@@ -185,6 +187,9 @@ export function classifyError(
         return new PermitswapError(parsed.code, name, contract, all);
       }
     }
+    // the origin is a contract we were told about but not one of ours, an asset
+    // contract refusing a transfer for instance. Its code means something else.
+    if (Object.keys(known).length > 0) return undefined;
   }
   const first = all[0];
   return new PermitswapError(

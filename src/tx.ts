@@ -143,7 +143,13 @@ export class Invoker {
 
     const sim = await this.server.simulateTransaction(tx);
     if (rpc.Api.isSimulationError(sim)) {
-      throw classifyError(sim, this.known) ?? new Error(sim.error);
+      const typed = classifyError(sim, this.known);
+      if (typed) {
+        // keep the raw response around for anyone debugging a refusal
+        typed.cause = sim;
+        throw typed;
+      }
+      throw new Error(sim.error, { cause: sim });
     }
 
     const prepared = rpc.assembleTransaction(tx, sim).build();

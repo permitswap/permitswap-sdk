@@ -34,6 +34,9 @@ describe("parseContractError", () => {
   });
 });
 
+// the rpc hands symbols back as XdrString objects, which are not plain strings
+const sym = (s: string) => ({ toString: () => s });
+
 // same shape the testnet rpc returned for a failed simulation, trimmed
 const errorEvent = (contractId: string | null, code: number) => ({
   toXdrObject: () => ({
@@ -41,13 +44,13 @@ const errorEvent = (contractId: string | null, code: number) => ({
     event: {
       contractId: contractId ? StrKey.decodeContract(contractId) : null,
       type: 2,
-      body: { v: 0, v0: { topics: [{ sym: "error" }, { error: { contractCode: code } }] } },
+      body: { v: 0, v0: { topics: [{ sym: sym("error") }, { error: { contractCode: code } }] } },
     },
   }),
 });
 const callEvent = () => ({
   toXdrObject: () => ({
-    event: { contractId: null, type: 2, body: { v: 0, v0: { topics: [{ sym: "fn_call" }] } } },
+    event: { contractId: null, type: 2, body: { v: 0, v0: { topics: [{ sym: sym("fn_call") }] } } },
   }),
 });
 
@@ -92,6 +95,19 @@ describe("classifyError", () => {
     const fromPool = classifyError(simulation(pool, 2), known);
     expect(fromPool?.contract).toBe("pool");
     expect(fromPool?.name).toBe("NotInitialized");
+  });
+
+  it("does not label an error that another contract raised", () => {
+    const hook = id();
+    const assetContract = id();
+    const sim = {
+      error: "HostError: Error(Contract, #3)",
+      events: [errorEvent(assetContract, 3)],
+    };
+    // #3 is SameToken on the pool, but this came from the asset contract
+    expect(classifyError(sim, { hook })).toBeUndefined();
+    // with nothing known the reading stays ambiguous instead
+    expect(classifyError(sim)?.contract).toBeUndefined();
   });
 
   it("keeps every reading when the source is unknown", () => {

@@ -82,7 +82,7 @@ describe("Reader", () => {
       toXdrObject: () => ({
         event: {
           contractId: StrKey.decodeContract(contract),
-          body: { v0: { topics: [{ sym: "error" }, { error: { contractCode: code } }] } },
+          body: { v0: { topics: [{ sym: { toString: () => "error" } }, { error: { contractCode: code } }] } },
         },
       }),
     });

@@ -14,7 +14,9 @@
     "sourceMap": true,
     "outDir": "dist",
     "rootDir": ".",
-    "noEmit": true
+    "noEmit": true,
+    "types": ["node"],
+    "paths": { "@permitswap/sdk": ["./src/index.ts"] }
   },
-  "include": ["src", "test"]
+  "include": ["src", "test", "scripts", "examples"]
 }

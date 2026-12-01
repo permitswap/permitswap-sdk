@@ -85,7 +85,7 @@ describe("Invoker", () => {
       toXdrObject: () => ({
         event: {
           contractId: StrKey.decodeContract(hook),
-          body: { v0: { topics: [{ sym: "error" }, { error: { contractCode: 2 } }] } },
+          body: { v0: { topics: [{ sym: { toString: () => "error" } }, { error: { contractCode: 2 } }] } },
         },
       }),
     };
