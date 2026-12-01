@@ -1,0 +1,4249 @@
+{
+ "note": "generated from the Rust math in permitswap-contracts crates/pool/src/math.rs",
+ "amountOut": [
+  {
+   "amountIn": "241296672996",
+   "reserveIn": "10",
+   "reserveOut": "781457016993",
+   "feeBps": 1000,
+   "expect": "781457016957"
+  },
+  {
+   "amountIn": "155304",
+   "reserveIn": "945",
+   "reserveOut": "9",
+   "feeBps": 30,
+   "expect": "8"
+  },
+  {
+   "amountIn": "177790740236",
+   "reserveIn": "511",
+   "reserveOut": "1",
+   "feeBps": 30,
+   "expect": "0"
+  },
+  {
+   "amountIn": "194",
+   "reserveIn": "679286",
+   "reserveOut": "10",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "416236",
+   "reserveIn": "1",
+   "reserveOut": "882",
+   "feeBps": 1000,
+   "expect": "881"
+  },
+  {
+   "amountIn": "46077",
+   "reserveIn": "910339589087",
+   "reserveOut": "481624347065",
+   "feeBps": 100,
+   "expect": "24133"
+  },
+  {
+   "amountIn": "8",
+   "reserveIn": "343345",
+   "reserveOut": "718534533622",
+   "feeBps": 5,
+   "expect": "16733222"
+  },
+  {
+   "amountIn": "393371477617",
+   "reserveIn": "950814",
+   "reserveOut": "576",
+   "feeBps": 0,
+   "expect": "575"
+  },
+  {
+   "amountIn": "10884",
+   "reserveIn": "2",
+   "reserveOut": "709567",
+   "feeBps": 5,
+   "expect": "709436"
+  },
+  {
+   "amountIn": "406416011231",
+   "reserveIn": "401327",
+   "reserveOut": "976617683958",
+   "feeBps": 100,
+   "expect": "976616709828"
+  },
+  {
+   "amountIn": "831001222884",
+   "reserveIn": "8",
+   "reserveOut": "592178305279",
+   "feeBps": 100,
+   "expect": "592178305273"
+  },
+  {
+   "amountIn": "344",
+   "reserveIn": "493246351937",
+   "reserveOut": "3107",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "28058",
+   "reserveIn": "5",
+   "reserveOut": "556",
+   "feeBps": 0,
+   "expect": "555"
+  },
+  {
+   "amountIn": "185263982711",
+   "reserveIn": "855366",
+   "reserveOut": "657",
+   "feeBps": 30,
+   "expect": "656"
+  },
+  {
+   "amountIn": "56972310523",
+   "reserveIn": "596802",
+   "reserveOut": "886",
+   "feeBps": 1000,
+   "expect": "885"
+  },
+  {
+   "amountIn": "227",
+   "reserveIn": "469",
+   "reserveOut": "1",
+   "feeBps": 5,
+   "expect": "0"
+  },
+  {
+   "amountIn": "478054742034",
+   "reserveIn": "8",
+   "reserveOut": "327173",
+   "feeBps": 100,
+   "expect": "327172"
+  },
+  {
+   "amountIn": "368",
+   "reserveIn": "746790",
+   "reserveOut": "277",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "408398",
+   "reserveIn": "10",
+   "reserveOut": "719631",
+   "feeBps": 0,
+   "expect": "719613"
+  },
+  {
+   "amountIn": "247",
+   "reserveIn": "8",
+   "reserveOut": "848159209330",
+   "feeBps": 0,
+   "expect": "821550292958"
+  },
+  {
+   "amountIn": "985",
+   "reserveIn": "3",
+   "reserveOut": "336",
+   "feeBps": 0,
+   "expect": "334"
+  },
+  {
+   "amountIn": "614571",
+   "reserveIn": "1004",
+   "reserveOut": "1",
+   "feeBps": 1000,
+   "expect": "0"
+  },
+  {
+   "amountIn": "653121310428",
+   "reserveIn": "4",
+   "reserveOut": "35570926036",
+   "feeBps": 100,
+   "expect": "35570926035"
+  },
+  {
+   "amountIn": "417",
+   "reserveIn": "9",
+   "reserveOut": "6",
+   "feeBps": 0,
+   "expect": "5"
+  },
+  {
+   "amountIn": "571021",
+   "reserveIn": "298847680625",
+   "reserveOut": "246019432532",
+   "feeBps": 100,
+   "expect": "465378"
+  },
+  {
+   "amountIn": "385",
+   "reserveIn": "144",
+   "reserveOut": "967048783328",
+   "feeBps": 30,
+   "expect": "703230759477"
+  },
+  {
+   "amountIn": "107767835021",
+   "reserveIn": "504371299806",
+   "reserveOut": "5",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "994508250014",
+   "reserveIn": "6",
+   "reserveOut": "387254",
+   "feeBps": 1000,
+   "expect": "387253"
+  },
+  {
+   "amountIn": "864224",
+   "reserveIn": "188",
+   "reserveOut": "484056888384",
+   "feeBps": 100,
+   "expect": "483950548221"
+  },
+  {
+   "amountIn": "8",
+   "reserveIn": "357811347991",
+   "reserveOut": "268648",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "3",
+   "reserveIn": "497",
+   "reserveOut": "8",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "829",
+   "reserveIn": "4",
+   "reserveOut": "340743",
+   "feeBps": 0,
+   "expect": "339106"
+  },
+  {
+   "amountIn": "68",
+   "reserveIn": "145804772437",
+   "reserveOut": "320782238916",
+   "feeBps": 0,
+   "expect": "149"
+  },
+  {
+   "amountIn": "227839815548",
+   "reserveIn": "399",
+   "reserveOut": "221",
+   "feeBps": 5,
+   "expect": "220"
+  },
+  {
+   "amountIn": "268345",
+   "reserveIn": "471417",
+   "reserveOut": "57009",
+   "feeBps": 0,
+   "expect": "20679"
+  },
+  {
+   "amountIn": "762308636703",
+   "reserveIn": "90774",
+   "reserveOut": "9",
+   "feeBps": 5,
+   "expect": "8"
+  },
+  {
+   "amountIn": "740510702187",
+   "reserveIn": "623408129029",
+   "reserveOut": "931459438740",
+   "feeBps": 1000,
+   "expect": "481274230977"
+  },
+  {
+   "amountIn": "173219",
+   "reserveIn": "938678246690",
+   "reserveOut": "42",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "355",
+   "reserveIn": "870",
+   "reserveOut": "229842",
+   "feeBps": 1000,
+   "expect": "61735"
+  },
+  {
+   "amountIn": "6",
+   "reserveIn": "81708",
+   "reserveOut": "8",
+   "feeBps": 1000,
+   "expect": "0"
+  },
+  {
+   "amountIn": "455278010149",
+   "reserveIn": "666438313296",
+   "reserveOut": "1",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "348927",
+   "reserveIn": "788120",
+   "reserveOut": "5",
+   "feeBps": 100,
+   "expect": "1"
+  },
+  {
+   "amountIn": "643455177695",
+   "reserveIn": "286388",
+   "reserveOut": "191",
+   "feeBps": 100,
+   "expect": "190"
+  },
+  {
+   "amountIn": "716672",
+   "reserveIn": "246",
+   "reserveOut": "902029",
+   "feeBps": 100,
+   "expect": "901716"
+  },
+  {
+   "amountIn": "4",
+   "reserveIn": "386779080272",
+   "reserveOut": "344",
+   "feeBps": 1000,
+   "expect": "0"
+  },
+  {
+   "amountIn": "359253933941",
+   "reserveIn": "158683367098",
+   "reserveOut": "334",
+   "feeBps": 1000,
+   "expect": "224"
+  },
+  {
+   "amountIn": "5",
+   "reserveIn": "813",
+   "reserveOut": "8",
+   "feeBps": 1000,
+   "expect": "0"
+  },
+  {
+   "amountIn": "303075",
+   "reserveIn": "607060722087",
+   "reserveOut": "852349",
+   "feeBps": 30,
+   "expect": "0"
+  },
+  {
+   "amountIn": "958",
+   "reserveIn": "156161",
+   "reserveOut": "927312",
+   "feeBps": 0,
+   "expect": "5654"
+  },
+  {
+   "amountIn": "983470265097",
+   "reserveIn": "226932556978",
+   "reserveOut": "8",
+   "feeBps": 0,
+   "expect": "6"
+  },
+  {
+   "amountIn": "2",
+   "reserveIn": "687339",
+   "reserveOut": "852338",
+   "feeBps": 0,
+   "expect": "2"
+  },
+  {
+   "amountIn": "454513",
+   "reserveIn": "894393218166",
+   "reserveOut": "3",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "3",
+   "reserveIn": "370",
+   "reserveOut": "938242",
+   "feeBps": 30,
+   "expect": "7523"
+  },
+  {
+   "amountIn": "909",
+   "reserveIn": "471",
+   "reserveOut": "733",
+   "feeBps": 5,
+   "expect": "482"
+  },
+  {
+   "amountIn": "635266655667",
+   "reserveIn": "456356019634",
+   "reserveOut": "2",
+   "feeBps": 30,
+   "expect": "1"
+  },
+  {
+   "amountIn": "585140835933",
+   "reserveIn": "728744",
+   "reserveOut": "803",
+   "feeBps": 100,
+   "expect": "802"
+  },
+  {
+   "amountIn": "24736",
+   "reserveIn": "3",
+   "reserveOut": "10",
+   "feeBps": 30,
+   "expect": "9"
+  },
+  {
+   "amountIn": "231775542624",
+   "reserveIn": "867",
+   "reserveOut": "16",
+   "feeBps": 1000,
+   "expect": "15"
+  },
+  {
+   "amountIn": "10918049400",
+   "reserveIn": "6",
+   "reserveOut": "770406499270",
+   "feeBps": 5,
+   "expect": "770406498846"
+  },
+  {
+   "amountIn": "857",
+   "reserveIn": "277",
+   "reserveOut": "4",
+   "feeBps": 30,
+   "expect": "3"
+  },
+  {
+   "amountIn": "166339055160",
+   "reserveIn": "555",
+   "reserveOut": "9",
+   "feeBps": 0,
+   "expect": "8"
+  },
+  {
+   "amountIn": "146435",
+   "reserveIn": "834850",
+   "reserveOut": "309",
+   "feeBps": 30,
+   "expect": "45"
+  },
+  {
+   "amountIn": "25922",
+   "reserveIn": "2",
+   "reserveOut": "337384",
+   "feeBps": 5,
+   "expect": "337357"
+  },
+  {
+   "amountIn": "976620387017",
+   "reserveIn": "788753817387",
+   "reserveOut": "935939195032",
+   "feeBps": 1000,
+   "expect": "493281506189"
+  },
+  {
+   "amountIn": "4",
+   "reserveIn": "95787",
+   "reserveOut": "636885",
+   "feeBps": 100,
+   "expect": "26"
+  },
+  {
+   "amountIn": "313",
+   "reserveIn": "227",
+   "reserveOut": "2",
+   "feeBps": 100,
+   "expect": "1"
+  },
+  {
+   "amountIn": "1",
+   "reserveIn": "1",
+   "reserveOut": "7",
+   "feeBps": 100,
+   "expect": "3"
+  },
+  {
+   "amountIn": "5",
+   "reserveIn": "792",
+   "reserveOut": "154180",
+   "feeBps": 1000,
+   "expect": "871"
+  },
+  {
+   "amountIn": "10",
+   "reserveIn": "156891069376",
+   "reserveOut": "824",
+   "feeBps": 5,
+   "expect": "0"
+  },
+  {
+   "amountIn": "72",
+   "reserveIn": "223491",
+   "reserveOut": "301496",
+   "feeBps": 30,
+   "expect": "96"
+  },
+  {
+   "amountIn": "381470",
+   "reserveIn": "9",
+   "reserveOut": "3",
+   "feeBps": 100,
+   "expect": "2"
+  },
+  {
+   "amountIn": "934423",
+   "reserveIn": "737978896072",
+   "reserveOut": "932",
+   "feeBps": 30,
+   "expect": "0"
+  },
+  {
+   "amountIn": "1",
+   "reserveIn": "4",
+   "reserveOut": "665973",
+   "feeBps": 0,
+   "expect": "133194"
+  },
+  {
+   "amountIn": "739086137459",
+   "reserveIn": "457282656040",
+   "reserveOut": "790",
+   "feeBps": 1000,
+   "expect": "468"
+  },
+  {
+   "amountIn": "711819951181",
+   "reserveIn": "307081540411",
+   "reserveOut": "288416175173",
+   "feeBps": 5,
+   "expect": "201461516540"
+  },
+  {
+   "amountIn": "451",
+   "reserveIn": "9",
+   "reserveOut": "641",
+   "feeBps": 100,
+   "expect": "628"
+  },
+  {
+   "amountIn": "5",
+   "reserveIn": "7",
+   "reserveOut": "2",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "975",
+   "reserveIn": "310",
+   "reserveOut": "610861807639",
+   "feeBps": 0,
+   "expect": "463494367663"
+  },
+  {
+   "amountIn": "969122",
+   "reserveIn": "2",
+   "reserveOut": "376293",
+   "feeBps": 30,
+   "expect": "376292"
+  },
+  {
+   "amountIn": "212143",
+   "reserveIn": "76531623286",
+   "reserveOut": "2",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "76",
+   "reserveIn": "239490635964",
+   "reserveOut": "6",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "508476027747",
+   "reserveIn": "681813",
+   "reserveOut": "815271145724",
+   "feeBps": 5,
+   "expect": "815270051985"
+  },
+  {
+   "amountIn": "925028770494",
+   "reserveIn": "9",
+   "reserveOut": "3",
+   "feeBps": 30,
+   "expect": "2"
+  },
+  {
+   "amountIn": "639",
+   "reserveIn": "23",
+   "reserveOut": "3",
+   "feeBps": 0,
+   "expect": "2"
+  },
+  {
+   "amountIn": "182",
+   "reserveIn": "382165",
+   "reserveOut": "355310",
+   "feeBps": 5,
+   "expect": "169"
+  },
+  {
+   "amountIn": "652844",
+   "reserveIn": "977",
+   "reserveOut": "470",
+   "feeBps": 5,
+   "expect": "469"
+  },
+  {
+   "amountIn": "874261",
+   "reserveIn": "379327",
+   "reserveOut": "423817",
+   "feeBps": 5,
+   "expect": "295528"
+  },
+  {
+   "amountIn": "6",
+   "reserveIn": "74201",
+   "reserveOut": "246386569207",
+   "feeBps": 1000,
+   "expect": "17929551"
+  },
+  {
+   "amountIn": "484",
+   "reserveIn": "23423",
+   "reserveOut": "659653",
+   "feeBps": 30,
+   "expect": "13315"
+  },
+  {
+   "amountIn": "206",
+   "reserveIn": "622731910221",
+   "reserveOut": "851393",
+   "feeBps": 30,
+   "expect": "0"
+  },
+  {
+   "amountIn": "133911185698",
+   "reserveIn": "939",
+   "reserveOut": "3",
+   "feeBps": 30,
+   "expect": "2"
+  },
+  {
+   "amountIn": "1",
+   "reserveIn": "579",
+   "reserveOut": "934",
+   "feeBps": 5,
+   "expect": "1"
+  },
+  {
+   "amountIn": "279483",
+   "reserveIn": "729804",
+   "reserveOut": "1",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "212262677052",
+   "reserveIn": "161",
+   "reserveOut": "8",
+   "feeBps": 1000,
+   "expect": "7"
+  },
+  {
+   "amountIn": "757",
+   "reserveIn": "911",
+   "reserveOut": "3",
+   "feeBps": 5,
+   "expect": "1"
+  },
+  {
+   "amountIn": "405466",
+   "reserveIn": "512",
+   "reserveOut": "532991",
+   "feeBps": 30,
+   "expect": "532316"
+  },
+  {
+   "amountIn": "1",
+   "reserveIn": "8",
+   "reserveOut": "288116",
+   "feeBps": 30,
+   "expect": "31927"
+  },
+  {
+   "amountIn": "381313194830",
+   "reserveIn": "5",
+   "reserveOut": "719",
+   "feeBps": 30,
+   "expect": "718"
+  },
+  {
+   "amountIn": "2",
+   "reserveIn": "24416",
+   "reserveOut": "282",
+   "feeBps": 30,
+   "expect": "0"
+  },
+  {
+   "amountIn": "623323",
+   "reserveIn": "850852",
+   "reserveOut": "816",
+   "feeBps": 30,
+   "expect": "344"
+  },
+  {
+   "amountIn": "832277",
+   "reserveIn": "866695",
+   "reserveOut": "949358",
+   "feeBps": 5,
+   "expect": "464944"
+  },
+  {
+   "amountIn": "688943",
+   "reserveIn": "301001",
+   "reserveOut": "628578",
+   "feeBps": 1000,
+   "expect": "423157"
+  },
+  {
+   "amountIn": "623",
+   "reserveIn": "8",
+   "reserveOut": "844307751662",
+   "feeBps": 0,
+   "expect": "833603374461"
+  },
+  {
+   "amountIn": "694352010083",
+   "reserveIn": "805650333632",
+   "reserveOut": "467",
+   "feeBps": 5,
+   "expect": "216"
+  },
+  {
+   "amountIn": "604437",
+   "reserveIn": "177283907024",
+   "reserveOut": "49",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "881285238726",
+   "reserveIn": "6",
+   "reserveOut": "453128307356",
+   "feeBps": 1000,
+   "expect": "453128307352"
+  },
+  {
+   "amountIn": "9",
+   "reserveIn": "8",
+   "reserveOut": "621112",
+   "feeBps": 0,
+   "expect": "328824"
+  },
+  {
+   "amountIn": "572",
+   "reserveIn": "545088582927",
+   "reserveOut": "177953",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "5",
+   "reserveIn": "2",
+   "reserveOut": "701382371570",
+   "feeBps": 30,
+   "expect": "500557068328"
+  },
+  {
+   "amountIn": "282",
+   "reserveIn": "100164102142",
+   "reserveOut": "5",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "2",
+   "reserveIn": "82817",
+   "reserveOut": "615924326911",
+   "feeBps": 1000,
+   "expect": "13386619"
+  },
+  {
+   "amountIn": "303306517354",
+   "reserveIn": "1",
+   "reserveOut": "498",
+   "feeBps": 1000,
+   "expect": "497"
+  },
+  {
+   "amountIn": "958593469212",
+   "reserveIn": "3",
+   "reserveOut": "9",
+   "feeBps": 0,
+   "expect": "8"
+  },
+  {
+   "amountIn": "66",
+   "reserveIn": "430460066328",
+   "reserveOut": "640",
+   "feeBps": 1000,
+   "expect": "0"
+  },
+  {
+   "amountIn": "4",
+   "reserveIn": "828760998578",
+   "reserveOut": "5",
+   "feeBps": 1000,
+   "expect": "0"
+  },
+  {
+   "amountIn": "902",
+   "reserveIn": "231721",
+   "reserveOut": "525949813172",
+   "feeBps": 1000,
+   "expect": "1836154118"
+  },
+  {
+   "amountIn": "570418",
+   "reserveIn": "659",
+   "reserveOut": "4",
+   "feeBps": 30,
+   "expect": "3"
+  },
+  {
+   "amountIn": "346",
+   "reserveIn": "448607769917",
+   "reserveOut": "600234",
+   "feeBps": 5,
+   "expect": "0"
+  },
+  {
+   "amountIn": "47872347236",
+   "reserveIn": "6",
+   "reserveOut": "72481753560",
+   "feeBps": 1000,
+   "expect": "72481753549"
+  },
+  {
+   "amountIn": "450",
+   "reserveIn": "327301",
+   "reserveOut": "424434029690",
+   "feeBps": 100,
+   "expect": "576925642"
+  },
+  {
+   "amountIn": "954619998910",
+   "reserveIn": "6",
+   "reserveOut": "33559",
+   "feeBps": 5,
+   "expect": "33558"
+  },
+  {
+   "amountIn": "93181070936",
+   "reserveIn": "632",
+   "reserveOut": "760557255293",
+   "feeBps": 1000,
+   "expect": "760557249561"
+  },
+  {
+   "amountIn": "525439496695",
+   "reserveIn": "21290655626",
+   "reserveOut": "666",
+   "feeBps": 100,
+   "expect": "639"
+  },
+  {
+   "amountIn": "4",
+   "reserveIn": "396043",
+   "reserveOut": "65214",
+   "feeBps": 5,
+   "expect": "0"
+  },
+  {
+   "amountIn": "120371270466",
+   "reserveIn": "837",
+   "reserveOut": "40",
+   "feeBps": 30,
+   "expect": "39"
+  },
+  {
+   "amountIn": "568023",
+   "reserveIn": "14580",
+   "reserveOut": "337",
+   "feeBps": 0,
+   "expect": "328"
+  },
+  {
+   "amountIn": "799059",
+   "reserveIn": "56846815694",
+   "reserveOut": "454",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "948",
+   "reserveIn": "238456",
+   "reserveOut": "568",
+   "feeBps": 0,
+   "expect": "2"
+  },
+  {
+   "amountIn": "6",
+   "reserveIn": "776104",
+   "reserveOut": "829",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "4",
+   "reserveIn": "743479262546",
+   "reserveOut": "10",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "9",
+   "reserveIn": "358",
+   "reserveOut": "577807",
+   "feeBps": 100,
+   "expect": "14031"
+  },
+  {
+   "amountIn": "311542",
+   "reserveIn": "41",
+   "reserveOut": "3",
+   "feeBps": 1000,
+   "expect": "2"
+  },
+  {
+   "amountIn": "421",
+   "reserveIn": "4",
+   "reserveOut": "215272",
+   "feeBps": 100,
+   "expect": "213225"
+  },
+  {
+   "amountIn": "674327",
+   "reserveIn": "153944",
+   "reserveOut": "7",
+   "feeBps": 30,
+   "expect": "5"
+  },
+  {
+   "amountIn": "735840535429",
+   "reserveIn": "380968398409",
+   "reserveOut": "259854",
+   "feeBps": 0,
+   "expect": "171212"
+  },
+  {
+   "amountIn": "1",
+   "reserveIn": "10",
+   "reserveOut": "858381",
+   "feeBps": 30,
+   "expect": "77821"
+  },
+  {
+   "amountIn": "741946",
+   "reserveIn": "575",
+   "reserveOut": "7",
+   "feeBps": 5,
+   "expect": "6"
+  },
+  {
+   "amountIn": "593627258581",
+   "reserveIn": "942209",
+   "reserveOut": "416633333775",
+   "feeBps": 100,
+   "expect": "416632665813"
+  },
+  {
+   "amountIn": "4",
+   "reserveIn": "173878",
+   "reserveOut": "128",
+   "feeBps": 1000,
+   "expect": "0"
+  },
+  {
+   "amountIn": "9",
+   "reserveIn": "656",
+   "reserveOut": "935281",
+   "feeBps": 100,
+   "expect": "12533"
+  },
+  {
+   "amountIn": "609",
+   "reserveIn": "791",
+   "reserveOut": "966",
+   "feeBps": 0,
+   "expect": "420"
+  },
+  {
+   "amountIn": "8",
+   "reserveIn": "437739",
+   "reserveOut": "602731913725",
+   "feeBps": 5,
+   "expect": "11009657"
+  },
+  {
+   "amountIn": "782241564110",
+   "reserveIn": "3",
+   "reserveOut": "417",
+   "feeBps": 1000,
+   "expect": "416"
+  },
+  {
+   "amountIn": "214",
+   "reserveIn": "873296659279",
+   "reserveOut": "262507964111",
+   "feeBps": 0,
+   "expect": "64"
+  },
+  {
+   "amountIn": "953463659879",
+   "reserveIn": "344788",
+   "reserveOut": "19",
+   "feeBps": 5,
+   "expect": "18"
+  },
+  {
+   "amountIn": "4",
+   "reserveIn": "897524",
+   "reserveOut": "276",
+   "feeBps": 30,
+   "expect": "0"
+  },
+  {
+   "amountIn": "1",
+   "reserveIn": "61",
+   "reserveOut": "1",
+   "feeBps": 1000,
+   "expect": "0"
+  },
+  {
+   "amountIn": "9",
+   "reserveIn": "338",
+   "reserveOut": "507277359457",
+   "feeBps": 1000,
+   "expect": "11872136988"
+  },
+  {
+   "amountIn": "465",
+   "reserveIn": "382",
+   "reserveOut": "991058",
+   "feeBps": 5,
+   "expect": "543964"
+  },
+  {
+   "amountIn": "1",
+   "reserveIn": "8",
+   "reserveOut": "554659",
+   "feeBps": 0,
+   "expect": "61628"
+  },
+  {
+   "amountIn": "10",
+   "reserveIn": "245498",
+   "reserveOut": "488",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "70321290039",
+   "reserveIn": "231511808411",
+   "reserveOut": "954201",
+   "feeBps": 5,
+   "expect": "222225"
+  },
+  {
+   "amountIn": "802685545732",
+   "reserveIn": "74",
+   "reserveOut": "390649",
+   "feeBps": 0,
+   "expect": "390648"
+  },
+  {
+   "amountIn": "390511307081",
+   "reserveIn": "787692423192",
+   "reserveOut": "743",
+   "feeBps": 0,
+   "expect": "246"
+  },
+  {
+   "amountIn": "576",
+   "reserveIn": "446437",
+   "reserveOut": "693211102604",
+   "feeBps": 100,
+   "expect": "884318337"
+  },
+  {
+   "amountIn": "206694",
+   "reserveIn": "95",
+   "reserveOut": "738",
+   "feeBps": 1000,
+   "expect": "737"
+  },
+  {
+   "amountIn": "7",
+   "reserveIn": "8",
+   "reserveOut": "276105",
+   "feeBps": 0,
+   "expect": "128849"
+  },
+  {
+   "amountIn": "766",
+   "reserveIn": "366047735177",
+   "reserveOut": "651650",
+   "feeBps": 30,
+   "expect": "0"
+  },
+  {
+   "amountIn": "629164377341",
+   "reserveIn": "312716160650",
+   "reserveOut": "207",
+   "feeBps": 0,
+   "expect": "138"
+  },
+  {
+   "amountIn": "799373300736",
+   "reserveIn": "7",
+   "reserveOut": "558",
+   "feeBps": 5,
+   "expect": "557"
+  },
+  {
+   "amountIn": "5",
+   "reserveIn": "790",
+   "reserveOut": "5862",
+   "feeBps": 0,
+   "expect": "36"
+  },
+  {
+   "amountIn": "8",
+   "reserveIn": "842086",
+   "reserveOut": "6",
+   "feeBps": 30,
+   "expect": "0"
+  },
+  {
+   "amountIn": "226",
+   "reserveIn": "815608",
+   "reserveOut": "6",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "252",
+   "reserveIn": "441749113158",
+   "reserveOut": "2",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "585456",
+   "reserveIn": "1",
+   "reserveOut": "388",
+   "feeBps": 1000,
+   "expect": "387"
+  },
+  {
+   "amountIn": "843939058113",
+   "reserveIn": "367948",
+   "reserveOut": "294",
+   "feeBps": 100,
+   "expect": "293"
+  },
+  {
+   "amountIn": "112398",
+   "reserveIn": "803",
+   "reserveOut": "8",
+   "feeBps": 1000,
+   "expect": "7"
+  },
+  {
+   "amountIn": "3",
+   "reserveIn": "897",
+   "reserveOut": "442",
+   "feeBps": 5,
+   "expect": "1"
+  },
+  {
+   "amountIn": "830573",
+   "reserveIn": "602521",
+   "reserveOut": "753363810256",
+   "feeBps": 1000,
+   "expect": "417137753350"
+  },
+  {
+   "amountIn": "320",
+   "reserveIn": "136205375222",
+   "reserveOut": "890",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "551400412771",
+   "reserveIn": "332299795195",
+   "reserveOut": "628659016795",
+   "feeBps": 0,
+   "expect": "392262939657"
+  },
+  {
+   "amountIn": "652678661205",
+   "reserveIn": "554391684317",
+   "reserveOut": "766849227696",
+   "feeBps": 1000,
+   "expect": "394512643541"
+  },
+  {
+   "amountIn": "7",
+   "reserveIn": "2",
+   "reserveOut": "413856105625",
+   "feeBps": 0,
+   "expect": "321888082152"
+  },
+  {
+   "amountIn": "835280",
+   "reserveIn": "37",
+   "reserveOut": "6",
+   "feeBps": 5,
+   "expect": "5"
+  },
+  {
+   "amountIn": "7",
+   "reserveIn": "30",
+   "reserveOut": "739225",
+   "feeBps": 30,
+   "expect": "139513"
+  },
+  {
+   "amountIn": "677",
+   "reserveIn": "638",
+   "reserveOut": "90822205103",
+   "feeBps": 5,
+   "expect": "46746549996"
+  },
+  {
+   "amountIn": "5",
+   "reserveIn": "116",
+   "reserveOut": "917975",
+   "feeBps": 100,
+   "expect": "37569"
+  },
+  {
+   "amountIn": "524125386253",
+   "reserveIn": "141289975953",
+   "reserveOut": "228984",
+   "feeBps": 30,
+   "expect": "180247"
+  },
+  {
+   "amountIn": "546",
+   "reserveIn": "361232",
+   "reserveOut": "954",
+   "feeBps": 100,
+   "expect": "1"
+  },
+  {
+   "amountIn": "770",
+   "reserveIn": "347790",
+   "reserveOut": "8",
+   "feeBps": 1000,
+   "expect": "0"
+  },
+  {
+   "amountIn": "5",
+   "reserveIn": "969",
+   "reserveOut": "8",
+   "feeBps": 5,
+   "expect": "0"
+  },
+  {
+   "amountIn": "457",
+   "reserveIn": "2",
+   "reserveOut": "949451",
+   "feeBps": 0,
+   "expect": "945313"
+  },
+  {
+   "amountIn": "159",
+   "reserveIn": "5",
+   "reserveOut": "10",
+   "feeBps": 30,
+   "expect": "9"
+  },
+  {
+   "amountIn": "2",
+   "reserveIn": "711047012622",
+   "reserveOut": "6",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "696659395244",
+   "reserveIn": "8",
+   "reserveOut": "132949",
+   "feeBps": 5,
+   "expect": "132948"
+  },
+  {
+   "amountIn": "6",
+   "reserveIn": "923202653136",
+   "reserveOut": "952",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "6",
+   "reserveIn": "529879251742",
+   "reserveOut": "793",
+   "feeBps": 5,
+   "expect": "0"
+  },
+  {
+   "amountIn": "805108",
+   "reserveIn": "900",
+   "reserveOut": "268762",
+   "feeBps": 30,
+   "expect": "268460"
+  },
+  {
+   "amountIn": "329309619112",
+   "reserveIn": "923",
+   "reserveOut": "9",
+   "feeBps": 5,
+   "expect": "8"
+  },
+  {
+   "amountIn": "9",
+   "reserveIn": "6",
+   "reserveOut": "3666049518",
+   "feeBps": 1000,
+   "expect": "2106028446"
+  },
+  {
+   "amountIn": "437",
+   "reserveIn": "950",
+   "reserveOut": "33519713489",
+   "feeBps": 0,
+   "expect": "10561005619"
+  },
+  {
+   "amountIn": "964",
+   "reserveIn": "981140442368",
+   "reserveOut": "9",
+   "feeBps": 30,
+   "expect": "0"
+  },
+  {
+   "amountIn": "101168",
+   "reserveIn": "8",
+   "reserveOut": "845111018328",
+   "feeBps": 0,
+   "expect": "845044195285"
+  },
+  {
+   "amountIn": "726076807964",
+   "reserveIn": "9",
+   "reserveOut": "5",
+   "feeBps": 5,
+   "expect": "4"
+  },
+  {
+   "amountIn": "7",
+   "reserveIn": "123",
+   "reserveOut": "859",
+   "feeBps": 0,
+   "expect": "46"
+  },
+  {
+   "amountIn": "835",
+   "reserveIn": "4",
+   "reserveOut": "4105",
+   "feeBps": 100,
+   "expect": "4085"
+  },
+  {
+   "amountIn": "5073605239",
+   "reserveIn": "442089425064",
+   "reserveOut": "153",
+   "feeBps": 100,
+   "expect": "1"
+  },
+  {
+   "amountIn": "7",
+   "reserveIn": "6",
+   "reserveOut": "302212",
+   "feeBps": 0,
+   "expect": "162729"
+  },
+  {
+   "amountIn": "918828",
+   "reserveIn": "6",
+   "reserveOut": "891708756121",
+   "feeBps": 5,
+   "expect": "891702930336"
+  },
+  {
+   "amountIn": "9",
+   "reserveIn": "8",
+   "reserveOut": "356161",
+   "feeBps": 5,
+   "expect": "188511"
+  },
+  {
+   "amountIn": "389",
+   "reserveIn": "2",
+   "reserveOut": "386087178886",
+   "feeBps": 5,
+   "expect": "384111325532"
+  },
+  {
+   "amountIn": "847770",
+   "reserveIn": "3",
+   "reserveOut": "258",
+   "feeBps": 100,
+   "expect": "257"
+  },
+  {
+   "amountIn": "694566794761",
+   "reserveIn": "367304768552",
+   "reserveOut": "7",
+   "feeBps": 5,
+   "expect": "4"
+  },
+  {
+   "amountIn": "132",
+   "reserveIn": "204246",
+   "reserveOut": "8",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "149599561599",
+   "reserveIn": "725419",
+   "reserveOut": "48052198933",
+   "feeBps": 0,
+   "expect": "48051965925"
+  },
+  {
+   "amountIn": "664349",
+   "reserveIn": "660920",
+   "reserveOut": "145",
+   "feeBps": 0,
+   "expect": "72"
+  },
+  {
+   "amountIn": "242428",
+   "reserveIn": "713",
+   "reserveOut": "1",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "59066",
+   "reserveIn": "6",
+   "reserveOut": "441385",
+   "feeBps": 30,
+   "expect": "441340"
+  },
+  {
+   "amountIn": "658",
+   "reserveIn": "964522784663",
+   "reserveOut": "513049640624",
+   "feeBps": 100,
+   "expect": "346"
+  },
+  {
+   "amountIn": "62077",
+   "reserveIn": "457559841859",
+   "reserveOut": "675890",
+   "feeBps": 1000,
+   "expect": "0"
+  },
+  {
+   "amountIn": "954819",
+   "reserveIn": "968498",
+   "reserveOut": "5",
+   "feeBps": 100,
+   "expect": "2"
+  },
+  {
+   "amountIn": "233812",
+   "reserveIn": "258",
+   "reserveOut": "984975435164",
+   "feeBps": 100,
+   "expect": "983878807189"
+  },
+  {
+   "amountIn": "8",
+   "reserveIn": "755187562941",
+   "reserveOut": "673626452704",
+   "feeBps": 30,
+   "expect": "7"
+  },
+  {
+   "amountIn": "483",
+   "reserveIn": "930",
+   "reserveOut": "707396",
+   "feeBps": 5,
+   "expect": "241726"
+  },
+  {
+   "amountIn": "399423979682",
+   "reserveIn": "1",
+   "reserveOut": "7",
+   "feeBps": 5,
+   "expect": "6"
+  },
+  {
+   "amountIn": "492716583015",
+   "reserveIn": "787763",
+   "reserveOut": "471557622543",
+   "feeBps": 100,
+   "expect": "471556860995"
+  },
+  {
+   "amountIn": "75748",
+   "reserveIn": "57",
+   "reserveOut": "9",
+   "feeBps": 100,
+   "expect": "8"
+  },
+  {
+   "amountIn": "811",
+   "reserveIn": "195",
+   "reserveOut": "10",
+   "feeBps": 1000,
+   "expect": "7"
+  },
+  {
+   "amountIn": "238",
+   "reserveIn": "80967327365",
+   "reserveOut": "442981",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "10",
+   "reserveIn": "124210643327",
+   "reserveOut": "83055494478",
+   "feeBps": 0,
+   "expect": "6"
+  },
+  {
+   "amountIn": "824122454608",
+   "reserveIn": "8",
+   "reserveOut": "821133345408",
+   "feeBps": 5,
+   "expect": "821133345400"
+  },
+  {
+   "amountIn": "28403724593",
+   "reserveIn": "773447",
+   "reserveOut": "397271",
+   "feeBps": 1000,
+   "expect": "397258"
+  },
+  {
+   "amountIn": "10",
+   "reserveIn": "545323",
+   "reserveOut": "611947644952",
+   "feeBps": 5,
+   "expect": "11215930"
+  },
+  {
+   "amountIn": "8",
+   "reserveIn": "921784262599",
+   "reserveOut": "833733",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "223130639817",
+   "reserveIn": "228100",
+   "reserveOut": "299",
+   "feeBps": 0,
+   "expect": "298"
+  },
+  {
+   "amountIn": "646",
+   "reserveIn": "139109",
+   "reserveOut": "738290681844",
+   "feeBps": 1000,
+   "expect": "3072811033"
+  },
+  {
+   "amountIn": "732098287128",
+   "reserveIn": "499",
+   "reserveOut": "4",
+   "feeBps": 0,
+   "expect": "3"
+  },
+  {
+   "amountIn": "876",
+   "reserveIn": "985854",
+   "reserveOut": "5",
+   "feeBps": 30,
+   "expect": "0"
+  },
+  {
+   "amountIn": "174310419265",
+   "reserveIn": "668977",
+   "reserveOut": "348982637059",
+   "feeBps": 100,
+   "expect": "348981284193"
+  },
+  {
+   "amountIn": "638987",
+   "reserveIn": "818457337885",
+   "reserveOut": "439689868979",
+   "feeBps": 100,
+   "expect": "339842"
+  },
+  {
+   "amountIn": "10",
+   "reserveIn": "412685",
+   "reserveOut": "112744946063",
+   "feeBps": 1000,
+   "expect": "2458733"
+  },
+  {
+   "amountIn": "10",
+   "reserveIn": "557383",
+   "reserveOut": "466190",
+   "feeBps": 100,
+   "expect": "8"
+  },
+  {
+   "amountIn": "815643415924",
+   "reserveIn": "999",
+   "reserveOut": "292",
+   "feeBps": 1000,
+   "expect": "291"
+  },
+  {
+   "amountIn": "199",
+   "reserveIn": "264",
+   "reserveOut": "571610",
+   "feeBps": 1000,
+   "expect": "231043"
+  },
+  {
+   "amountIn": "531577141738",
+   "reserveIn": "4",
+   "reserveOut": "801255343900",
+   "feeBps": 5,
+   "expect": "801255343893"
+  },
+  {
+   "amountIn": "61748",
+   "reserveIn": "569",
+   "reserveOut": "10",
+   "feeBps": 1000,
+   "expect": "9"
+  },
+  {
+   "amountIn": "540179602573",
+   "reserveIn": "915067625925",
+   "reserveOut": "227617",
+   "feeBps": 0,
+   "expect": "84490"
+  },
+  {
+   "amountIn": "123",
+   "reserveIn": "961",
+   "reserveOut": "375",
+   "feeBps": 1000,
+   "expect": "38"
+  },
+  {
+   "amountIn": "416",
+   "reserveIn": "88448",
+   "reserveOut": "10",
+   "feeBps": 5,
+   "expect": "0"
+  },
+  {
+   "amountIn": "9",
+   "reserveIn": "3",
+   "reserveOut": "7",
+   "feeBps": 0,
+   "expect": "5"
+  },
+  {
+   "amountIn": "9",
+   "reserveIn": "505",
+   "reserveOut": "887",
+   "feeBps": 0,
+   "expect": "15"
+  },
+  {
+   "amountIn": "1",
+   "reserveIn": "10",
+   "reserveOut": "737980668837",
+   "feeBps": 5,
+   "expect": "67058655257"
+  },
+  {
+   "amountIn": "895922",
+   "reserveIn": "467",
+   "reserveOut": "650",
+   "feeBps": 5,
+   "expect": "649"
+  },
+  {
+   "amountIn": "510",
+   "reserveIn": "782051",
+   "reserveOut": "290193",
+   "feeBps": 0,
+   "expect": "189"
+  },
+  {
+   "amountIn": "18",
+   "reserveIn": "903036",
+   "reserveOut": "6",
+   "feeBps": 0,
+   "expect": "0"
+  },
+  {
+   "amountIn": "5",
+   "reserveIn": "544",
+   "reserveOut": "375337491601",
+   "feeBps": 0,
+   "expect": "3418374240"
+  },
+  {
+   "amountIn": "755006",
+   "reserveIn": "391",
+   "reserveOut": "594",
+   "feeBps": 30,
+   "expect": "593"
+  },
+  {
+   "amountIn": "881885",
+   "reserveIn": "751404262500",
+   "reserveOut": "235",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "4",
+   "reserveIn": "456195",
+   "reserveOut": "599501",
+   "feeBps": 5,
+   "expect": "5"
+  },
+  {
+   "amountIn": "2",
+   "reserveIn": "674521",
+   "reserveOut": "139035185080",
+   "feeBps": 1000,
+   "expect": "371022"
+  },
+  {
+   "amountIn": "732211",
+   "reserveIn": "386028575769",
+   "reserveOut": "815335769962",
+   "feeBps": 100,
+   "expect": "1531043"
+  },
+  {
+   "amountIn": "594",
+   "reserveIn": "393679",
+   "reserveOut": "560444",
+   "feeBps": 100,
+   "expect": "835"
+  },
+  {
+   "amountIn": "464546100014",
+   "reserveIn": "712",
+   "reserveOut": "701753",
+   "feeBps": 100,
+   "expect": "701752"
+  },
+  {
+   "amountIn": "8",
+   "reserveIn": "340774533641",
+   "reserveOut": "111094",
+   "feeBps": 30,
+   "expect": "0"
+  },
+  {
+   "amountIn": "893",
+   "reserveIn": "3",
+   "reserveOut": "934",
+   "feeBps": 5,
+   "expect": "930"
+  },
+  {
+   "amountIn": "5",
+   "reserveIn": "480",
+   "reserveOut": "615688",
+   "feeBps": 5,
+   "expect": "6344"
+  },
+  {
+   "amountIn": "754749174252",
+   "reserveIn": "128",
+   "reserveOut": "298481033982",
+   "feeBps": 5,
+   "expect": "298481033931"
+  },
+  {
+   "amountIn": "536651726408",
+   "reserveIn": "5",
+   "reserveOut": "68",
+   "feeBps": 5,
+   "expect": "67"
+  },
+  {
+   "amountIn": "727871",
+   "reserveIn": "415469734816",
+   "reserveOut": "471",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "242",
+   "reserveIn": "703854",
+   "reserveOut": "533",
+   "feeBps": 5,
+   "expect": "0"
+  },
+  {
+   "amountIn": "774360223251",
+   "reserveIn": "678043157563",
+   "reserveOut": "296640",
+   "feeBps": 1000,
+   "expect": "150356"
+  },
+  {
+   "amountIn": "188085",
+   "reserveIn": "91867",
+   "reserveOut": "705911035289",
+   "feeBps": 5,
+   "expect": "474186593153"
+  },
+  {
+   "amountIn": "4",
+   "reserveIn": "514106",
+   "reserveOut": "18",
+   "feeBps": 100,
+   "expect": "0"
+  },
+  {
+   "amountIn": "446007",
+   "reserveIn": "87627097655",
+   "reserveOut": "438053811841",
+   "feeBps": 1000,
+   "expect": "2006648"
+  },
+  {
+   "amountIn": "236316",
+   "reserveIn": "396",
+   "reserveOut": "25921799180",
+   "feeBps": 1000,
+   "expect": "25873624723"
+  },
+  {
+   "amountIn": "10",
+   "reserveIn": "633840",
+   "reserveOut": "709",
+   "feeBps": 5,
+   "expect": "0"
+  },
+  {
+   "amountIn": "746272613747",
+   "reserveIn": "872275128373",
+   "reserveOut": "825444012882",
+   "feeBps": 1000,
+   "expect": "359089500923"
+  },
+  {
+   "amountIn": "716",
+   "reserveIn": "684499729019",
+   "reserveOut": "804113620261",
+   "feeBps": 5,
+   "expect": "840"
+  },
+  {
+   "amountIn": "8",
+   "reserveIn": "539269",
+   "reserveOut": "802182",
+   "feeBps": 100,
+   "expect": "11"
+  },
+  {
+   "amountIn": "924396",
+   "reserveIn": "8",
+   "reserveOut": "118094189065",
+   "feeBps": 0,
+   "expect": "118093167051"
+  },
+  {
+   "amountIn": "736828",
+   "reserveIn": "9",
+   "reserveOut": "3",
+   "feeBps": 1000,
+   "expect": "2"
+  },
+  {
+   "amountIn": "308615846172",
+   "reserveIn": "5",
+   "reserveOut": "2",
+   "feeBps": 100,
+   "expect": "1"
+  },
+  {
+   "amountIn": "794",
+   "reserveIn": "117081478944",
+   "reserveOut": "981",
+   "feeBps": 5,
+   "expect": "0"
+  },
+  {
+   "amountIn": "737188",
+   "reserveIn": "442",
+   "reserveOut": "611149",
+   "feeBps": 5,
+   "expect": "610782"
+  },
+  {
+   "amountIn": "436357",
+   "reserveIn": "250703525155",
+   "reserveOut": "271040",
+   "feeBps": 5,
+   "expect": "0"
+  },
+  {
+   "amountIn": "576986",
+   "reserveIn": "3",
+   "reserveOut": "196",
+   "feeBps": 1000,
+   "expect": "195"
+  },
+  {
+   "amountIn": "658561",
+   "reserveIn": "359156",
+   "reserveOut": "4",
+   "feeBps": 1000,
+   "expect": "2"
+  },
+  {
+   "amountIn": "61",
+   "reserveIn": "342",
+   "reserveOut": "425238",
+   "feeBps": 30,
+   "expect": "64202"
+  },
+  {
+   "amountIn": "539",
+   "reserveIn": "8",
+   "reserveOut": "178297661672",
+   "feeBps": 0,
+   "expect": "175690017625"
+  },
+  {
+   "amountIn": "75",
+   "reserveIn": "1",
+   "reserveOut": "826",
+   "feeBps": 30,
+   "expect": "815"
+  },
+  {
+   "amountIn": "182464",
+   "reserveIn": "622",
+   "reserveOut": "420984",
+   "feeBps": 30,
+   "expect": "419549"
+  },
+  {
+   "amountIn": "5",
+   "reserveIn": "274",
+   "reserveOut": "693221691770",
+   "feeBps": 100,
+   "expect": "12301299065"
+  },
+  {
+   "amountIn": "619",
+   "reserveIn": "289",
+   "reserveOut": "7",
+   "feeBps": 5,
+   "expect": "4"
+  },
+  {
+   "amountIn": "4",
+   "reserveIn": "434836",
+   "reserveOut": "4",
+   "feeBps": 1000,
+   "expect": "0"
+  },
+  {
+   "amountIn": "639547",
+   "reserveIn": "847252",
+   "reserveOut": "6",
+   "feeBps": 1000,
+   "expect": "2"
+  },
+  {
+   "amountIn": "265021",
+   "reserveIn": "798621209390",
+   "reserveOut": "47",
+   "feeBps": 30,
+   "expect": "0"
+  },
+  {
+   "amountIn": "570971221239",
+   "reserveIn": "581846612124",
+   "reserveOut": "70",
+   "feeBps": 1000,
+   "expect": "32"
+  },
+  {
+   "amountIn": "280109886683",
+   "reserveIn": "209879",
+   "reserveOut": "561843013247",
+   "feeBps": 5,
+   "expect": "561842592062"
+  },
+  {
+   "amountIn": "630",
+   "reserveIn": "611413270555",
+   "reserveOut": "240739879793",
+   "feeBps": 5,
+   "expect": "247"
+  },
+  {
+   "amountIn": "93",
+   "reserveIn": "4",
+   "reserveOut": "369338756358",
+   "feeBps": 30,
+   "expect": "354064358601"
+  },
+  {
+   "amountIn": "296906",
+   "reserveIn": "9",
+   "reserveOut": "76",
+   "feeBps": 100,
+   "expect": "75"
+  },
+  {
+   "amountIn": "759929",
+   "reserveIn": "916015",
+   "reserveOut": "908241311616",
+   "feeBps": 30,
+   "expect": "411150761075"
+  },
+  {
+   "amountIn": "317",
+   "reserveIn": "5",
+   "reserveOut": "4",
+   "feeBps": 1000,
+   "expect": "3"
+  },
+  {
+   "amountIn": "161848",
+   "reserveIn": "602",
+   "reserveOut": "247900",
+   "feeBps": 1000,
+   "expect": "246879"
+  },
+  {
+   "amountIn": "623",
+   "reserveIn": "59",
+   "reserveOut": "2",
+   "feeBps": 0,
+   "expect": "1"
+  },
+  {
+   "amountIn": "655049170239",
+   "reserveIn": "20227",
+   "reserveOut": "230320",
+   "feeBps": 30,
+   "expect": "230319"
+  },
+  {
+   "amountIn": "7",
+   "reserveIn": "313",
+   "reserveOut": "483",
+   "feeBps": 1000,
+   "expect": "9"
+  },
+  {
+   "amountIn": "550174",
+   "reserveIn": "181",
+   "reserveOut": "453",
+   "feeBps": 0,
+   "expect": "452"
+  },
+  {
+   "amountIn": "273729",
+   "reserveIn": "856494578972",
+   "reserveOut": "674",
+   "feeBps": 5,
+   "expect": "0"
+  },
+  {
+   "amountIn": "9",
+   "reserveIn": "1",
+   "reserveOut": "4",
+   "feeBps": 30,
+   "expect": "3"
+  }
+ ],
+ "initialShares": [
+  {
+   "a": "729106",
+   "b": "846",
+   "expect": "23835"
+  },
+  {
+   "a": "936442279773",
+   "b": "984589622414",
+   "expect": "960214220230"
+  },
+  {
+   "a": "790",
+   "b": "14791",
+   "expect": "2418"
+  },
+  {
+   "a": "234780",
+   "b": "5",
+   "expect": "83"
+  },
+  {
+   "a": "405",
+   "b": "4",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "922014",
+   "b": "687",
+   "expect": "24167"
+  },
+  {
+   "a": "165",
+   "b": "2",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "771112",
+   "b": "137",
+   "expect": "9278"
+  },
+  {
+   "a": "8",
+   "b": "799212",
+   "expect": "1528"
+  },
+  {
+   "a": "873",
+   "b": "720",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "996142",
+   "b": "266",
+   "expect": "15278"
+  },
+  {
+   "a": "490771",
+   "b": "836526",
+   "expect": "639736"
+  },
+  {
+   "a": "5",
+   "b": "17",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "409",
+   "b": "886",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "267230",
+   "b": "9",
+   "expect": "550"
+  },
+  {
+   "a": "5",
+   "b": "3",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "9",
+   "b": "10",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "782111435441",
+   "b": "300377",
+   "expect": "484693013"
+  },
+  {
+   "a": "529179",
+   "b": "569889",
+   "expect": "548156"
+  },
+  {
+   "a": "181986378005",
+   "b": "945651",
+   "expect": "414843067"
+  },
+  {
+   "a": "714581",
+   "b": "230514",
+   "expect": "404858"
+  },
+  {
+   "a": "3",
+   "b": "10",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "682868",
+   "b": "1",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "9",
+   "b": "98",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "675913398653",
+   "b": "266923963804",
+   "expect": "424755791846"
+  },
+  {
+   "a": "876",
+   "b": "593901",
+   "expect": "21809"
+  },
+  {
+   "a": "972245093583",
+   "b": "760947",
+   "expect": "860130959"
+  },
+  {
+   "a": "425900329137",
+   "b": "41105576267",
+   "expect": "132313560139"
+  },
+  {
+   "a": "531756",
+   "b": "944",
+   "expect": "21404"
+  },
+  {
+   "a": "469291",
+   "b": "508491",
+   "expect": "487497"
+  },
+  {
+   "a": "841323781668",
+   "b": "8",
+   "expect": "2593338"
+  },
+  {
+   "a": "245302",
+   "b": "507",
+   "expect": "10152"
+  },
+  {
+   "a": "9",
+   "b": "881",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "483",
+   "b": "906",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "187791",
+   "b": "113180",
+   "expect": "144788"
+  },
+  {
+   "a": "23",
+   "b": "7",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "95",
+   "b": "858",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "930577900209",
+   "b": "358623",
+   "expect": "577689780"
+  },
+  {
+   "a": "187706",
+   "b": "8",
+   "expect": "225"
+  },
+  {
+   "a": "147130727825",
+   "b": "435681",
+   "expect": "253182851"
+  },
+  {
+   "a": "190902",
+   "b": "814",
+   "expect": "11465"
+  },
+  {
+   "a": "2501",
+   "b": "534842582272",
+   "expect": "36572778"
+  },
+  {
+   "a": "156",
+   "b": "838169076950",
+   "expect": "11433787"
+  },
+  {
+   "a": "456",
+   "b": "757924307057",
+   "expect": "18589682"
+  },
+  {
+   "a": "697324189503",
+   "b": "522349325175",
+   "expect": "603528639426"
+  },
+  {
+   "a": "488906",
+   "b": "621",
+   "expect": "16424"
+  },
+  {
+   "a": "648",
+   "b": "26179555068",
+   "expect": "4117780"
+  },
+  {
+   "a": "2",
+   "b": "509807460129",
+   "expect": "1008759"
+  },
+  {
+   "a": "204890441349",
+   "b": "526868",
+   "expect": "328556783"
+  },
+  {
+   "a": "9",
+   "b": "938",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "812838579962",
+   "b": "128",
+   "expect": "10199163"
+  },
+  {
+   "a": "555451503030",
+   "b": "7",
+   "expect": "1970841"
+  },
+  {
+   "a": "6",
+   "b": "752197",
+   "expect": "1124"
+  },
+  {
+   "a": "176958187485",
+   "b": "543202",
+   "expect": "310037773"
+  },
+  {
+   "a": "400",
+   "b": "586376",
+   "expect": "14315"
+  },
+  {
+   "a": "3",
+   "b": "10",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "24116193462",
+   "b": "8",
+   "expect": "438237"
+  },
+  {
+   "a": "180878",
+   "b": "772",
+   "expect": "10816"
+  },
+  {
+   "a": "862644332455",
+   "b": "336179061010",
+   "expect": "538519229548"
+  },
+  {
+   "a": "7",
+   "b": "4",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "491428",
+   "b": "17",
+   "expect": "1890"
+  },
+  {
+   "a": "525",
+   "b": "9",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "105",
+   "b": "870",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "665738",
+   "b": "763",
+   "expect": "21537"
+  },
+  {
+   "a": "351",
+   "b": "878",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "188441344251",
+   "b": "646499866272",
+   "expect": "349037681576"
+  },
+  {
+   "a": "196",
+   "b": "496622",
+   "expect": "8865"
+  },
+  {
+   "a": "776",
+   "b": "857911845037",
+   "expect": "25800930"
+  },
+  {
+   "a": "792340",
+   "b": "7",
+   "expect": "1355"
+  },
+  {
+   "a": "681",
+   "b": "8",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "278313047913",
+   "b": "307777978727",
+   "expect": "292674950678"
+  },
+  {
+   "a": "500177506017",
+   "b": "511526817019",
+   "expect": "505820330340"
+  },
+  {
+   "a": "993519744037",
+   "b": "799735714695",
+   "expect": "891377148449"
+  },
+  {
+   "a": "940458",
+   "b": "3",
+   "expect": "679"
+  },
+  {
+   "a": "6",
+   "b": "825883",
+   "expect": "1226"
+  },
+  {
+   "a": "662172144617",
+   "b": "685249164950",
+   "expect": "673611837637"
+  },
+  {
+   "a": "839",
+   "b": "4",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "413982459867",
+   "b": "643578574502",
+   "expect": "516168809942"
+  },
+  {
+   "a": "798",
+   "b": "537409",
+   "expect": "19708"
+  },
+  {
+   "a": "116216",
+   "b": "9",
+   "expect": "22"
+  },
+  {
+   "a": "4",
+   "b": "729372",
+   "expect": "708"
+  },
+  {
+   "a": "381",
+   "b": "434",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "811518629879",
+   "b": "974928",
+   "expect": "889477630"
+  },
+  {
+   "a": "900",
+   "b": "231729",
+   "expect": "13441"
+  },
+  {
+   "a": "422232",
+   "b": "7",
+   "expect": "719"
+  },
+  {
+   "a": "492",
+   "b": "852876901483",
+   "expect": "20483516"
+  },
+  {
+   "a": "224360",
+   "b": "669",
+   "expect": "11251"
+  },
+  {
+   "a": "9",
+   "b": "695",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "184",
+   "b": "362467",
+   "expect": "7166"
+  },
+  {
+   "a": "392937",
+   "b": "653392",
+   "expect": "505697"
+  },
+  {
+   "a": "829",
+   "b": "7",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "9",
+   "b": "734",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "998241062960",
+   "b": "943",
+   "expect": "30680286"
+  },
+  {
+   "a": "8",
+   "b": "338551",
+   "expect": "645"
+  },
+  {
+   "a": "440793571983",
+   "b": "248883",
+   "expect": "331218000"
+  },
+  {
+   "a": "23520",
+   "b": "621",
+   "expect": "2821"
+  },
+  {
+   "a": "45",
+   "b": "886",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "a": "471488187960",
+   "b": "6",
+   "expect": "1680942"
+  },
+  {
+   "a": "841604",
+   "b": "172",
+   "expect": "11031"
+  },
+  {
+   "a": "557866",
+   "b": "6",
+   "expect": "829"
+  }
+ ],
+ "sharesForDeposit": [
+  {
+   "a": "282053389057",
+   "b": "670865",
+   "reserveA": "715607",
+   "reserveB": "803838",
+   "supply": "2",
+   "expect": "1"
+  },
+  {
+   "a": "810581850633",
+   "b": "414956702986",
+   "reserveA": "7",
+   "reserveB": "8",
+   "supply": "465526733812",
+   "expect": "24146679826808595945329"
+  },
+  {
+   "a": "687",
+   "b": "879",
+   "reserveA": "9",
+   "reserveB": "737",
+   "supply": "611",
+   "expect": "728"
+  },
+  {
+   "a": "2",
+   "b": "10149234920",
+   "reserveA": "221",
+   "reserveB": "582",
+   "supply": "301689652336",
+   "expect": "2730223098"
+  },
+  {
+   "a": "5",
+   "b": "313",
+   "reserveA": "8",
+   "reserveB": "879339138844",
+   "supply": "5",
+   "expect": "0"
+  },
+  {
+   "a": "5",
+   "b": "7",
+   "reserveA": "3",
+   "reserveB": "5",
+   "supply": "1",
+   "expect": "1"
+  },
+  {
+   "a": "640",
+   "b": "60998",
+   "reserveA": "1",
+   "reserveB": "3",
+   "supply": "1",
+   "expect": "640"
+  },
+  {
+   "a": "9",
+   "b": "6",
+   "reserveA": "842450",
+   "reserveB": "326",
+   "supply": "731525540269",
+   "expect": "7814979"
+  },
+  {
+   "a": "458522455443",
+   "b": "895107",
+   "reserveA": "345894",
+   "reserveB": "651",
+   "supply": "52",
+   "expect": "71498"
+  },
+  {
+   "a": "270373",
+   "b": "900233899795",
+   "reserveA": "18417175360",
+   "reserveB": "6",
+   "supply": "213756",
+   "expect": "3"
+  },
+  {
+   "a": "962",
+   "b": "710826292336",
+   "reserveA": "3",
+   "reserveB": "776",
+   "supply": "16525",
+   "expect": "5299016"
+  },
+  {
+   "a": "419654",
+   "b": "616",
+   "reserveA": "261701",
+   "reserveB": "937508136237",
+   "supply": "158926",
+   "expect": "0"
+  },
+  {
+   "a": "6",
+   "b": "341982",
+   "reserveA": "11",
+   "reserveB": "62",
+   "supply": "312560",
+   "expect": "170487"
+  },
+  {
+   "a": "8",
+   "b": "10287",
+   "reserveA": "138626052315",
+   "reserveB": "154131545305",
+   "supply": "875049945216",
+   "expect": "50"
+  },
+  {
+   "a": "6",
+   "b": "626156745916",
+   "reserveA": "194",
+   "reserveB": "436062",
+   "supply": "19",
+   "expect": "0"
+  },
+  {
+   "a": "9",
+   "b": "5",
+   "reserveA": "9",
+   "reserveB": "758",
+   "supply": "600006057734",
+   "expect": "3957823599"
+  },
+  {
+   "a": "635",
+   "b": "1",
+   "reserveA": "339",
+   "reserveB": "179",
+   "supply": "615",
+   "expect": "3"
+  },
+  {
+   "a": "579",
+   "b": "2",
+   "reserveA": "807129074443",
+   "reserveB": "823222210004",
+   "supply": "3",
+   "expect": "0"
+  },
+  {
+   "a": "906",
+   "b": "80119",
+   "reserveA": "210160899174",
+   "reserveB": "9",
+   "supply": "633",
+   "expect": "0"
+  },
+  {
+   "a": "722",
+   "b": "334551",
+   "reserveA": "562081",
+   "reserveB": "643258",
+   "supply": "6",
+   "expect": "0"
+  },
+  {
+   "a": "434470",
+   "b": "360",
+   "reserveA": "907901",
+   "reserveB": "905624",
+   "supply": "7",
+   "expect": "0"
+  },
+  {
+   "a": "718",
+   "b": "879331357626",
+   "reserveA": "872",
+   "reserveB": "101109",
+   "supply": "394280902848",
+   "expect": "324648725051"
+  },
+  {
+   "a": "487",
+   "b": "9",
+   "reserveA": "500",
+   "reserveB": "559511",
+   "supply": "770371591989",
+   "expect": "12391792"
+  },
+  {
+   "a": "80152",
+   "b": "1",
+   "reserveA": "9",
+   "reserveB": "5",
+   "supply": "606",
+   "expect": "121"
+  },
+  {
+   "a": "96127",
+   "b": "297667577673",
+   "reserveA": "728946859896",
+   "reserveB": "517",
+   "supply": "149",
+   "expect": "0"
+  },
+  {
+   "a": "3",
+   "b": "108",
+   "reserveA": "663882676850",
+   "reserveB": "168",
+   "supply": "110025882193",
+   "expect": "0"
+  },
+  {
+   "a": "568283863042",
+   "b": "821",
+   "reserveA": "7",
+   "reserveB": "6",
+   "supply": "291026",
+   "expect": "39822057"
+  },
+  {
+   "a": "823",
+   "b": "98",
+   "reserveA": "10232910523",
+   "reserveB": "273549",
+   "supply": "295333",
+   "expect": "0"
+  },
+  {
+   "a": "858837869806",
+   "b": "319",
+   "reserveA": "979",
+   "reserveB": "1",
+   "supply": "5",
+   "expect": "1595"
+  },
+  {
+   "a": "455",
+   "b": "10",
+   "reserveA": "341318801161",
+   "reserveB": "959835",
+   "supply": "964356",
+   "expect": "0"
+  },
+  {
+   "a": "10",
+   "b": "888874",
+   "reserveA": "635",
+   "reserveB": "1",
+   "supply": "1",
+   "expect": "0"
+  },
+  {
+   "a": "9",
+   "b": "680",
+   "reserveA": "419691",
+   "reserveB": "97134",
+   "supply": "346",
+   "expect": "0"
+  },
+  {
+   "a": "884945283391",
+   "b": "508510",
+   "reserveA": "6",
+   "reserveB": "565016213389",
+   "supply": "148690608201",
+   "expect": "133820"
+  },
+  {
+   "a": "730742",
+   "b": "67",
+   "reserveA": "240",
+   "reserveB": "933670",
+   "supply": "5",
+   "expect": "0"
+  },
+  {
+   "a": "4",
+   "b": "46285",
+   "reserveA": "707166",
+   "reserveB": "150",
+   "supply": "82460",
+   "expect": "0"
+  },
+  {
+   "a": "8",
+   "b": "117749",
+   "reserveA": "433643593597",
+   "reserveB": "13572015307",
+   "supply": "91454745126",
+   "expect": "1"
+  },
+  {
+   "a": "451",
+   "b": "10",
+   "reserveA": "773217",
+   "reserveB": "527720885962",
+   "supply": "7",
+   "expect": "0"
+  },
+  {
+   "a": "54",
+   "b": "475970",
+   "reserveA": "229",
+   "reserveB": "842",
+   "supply": "457260098457",
+   "expect": "107825525400"
+  },
+  {
+   "a": "69094810634",
+   "b": "4",
+   "reserveA": "745583",
+   "reserveB": "336758",
+   "supply": "787",
+   "expect": "0"
+  },
+  {
+   "a": "874",
+   "b": "29819586798",
+   "reserveA": "580",
+   "reserveB": "704374252133",
+   "supply": "325007595177",
+   "expect": "13759151708"
+  },
+  {
+   "a": "548332667856",
+   "b": "5",
+   "reserveA": "569",
+   "reserveB": "692",
+   "supply": "943489840009",
+   "expect": "6817123121"
+  },
+  {
+   "a": "552653",
+   "b": "486334",
+   "reserveA": "9",
+   "reserveB": "890",
+   "supply": "444324",
+   "expect": "242797604"
+  },
+  {
+   "a": "260",
+   "b": "641387",
+   "reserveA": "724047641164",
+   "reserveB": "506",
+   "supply": "668233777396",
+   "expect": "239"
+  },
+  {
+   "a": "2",
+   "b": "620955315916",
+   "reserveA": "33",
+   "reserveB": "125",
+   "supply": "4",
+   "expect": "0"
+  },
+  {
+   "a": "498825",
+   "b": "662788",
+   "reserveA": "634",
+   "reserveB": "5938274108",
+   "supply": "714",
+   "expect": "0"
+  },
+  {
+   "a": "792324",
+   "b": "10",
+   "reserveA": "583718",
+   "reserveB": "687",
+   "supply": "5",
+   "expect": "0"
+  },
+  {
+   "a": "7",
+   "b": "7",
+   "reserveA": "925",
+   "reserveB": "10",
+   "supply": "204929",
+   "expect": "1550"
+  },
+  {
+   "a": "601957",
+   "b": "276314",
+   "reserveA": "8",
+   "reserveB": "404177",
+   "supply": "366644",
+   "expect": "250654"
+  },
+  {
+   "a": "9",
+   "b": "5",
+   "reserveA": "449",
+   "reserveB": "307",
+   "supply": "550",
+   "expect": "8"
+  },
+  {
+   "a": "309338871070",
+   "b": "5",
+   "reserveA": "6",
+   "reserveB": "253294",
+   "supply": "10",
+   "expect": "0"
+  },
+  {
+   "a": "566825",
+   "b": "182636",
+   "reserveA": "493",
+   "reserveB": "6",
+   "supply": "946464329424",
+   "expect": "1088194003094845"
+  },
+  {
+   "a": "533",
+   "b": "763",
+   "reserveA": "661",
+   "reserveB": "7",
+   "supply": "431",
+   "expect": "347"
+  },
+  {
+   "a": "825",
+   "b": "72",
+   "reserveA": "70203529468",
+   "reserveB": "667",
+   "supply": "46",
+   "expect": "0"
+  },
+  {
+   "a": "968712210883",
+   "b": "512218921016",
+   "reserveA": "977",
+   "reserveB": "7",
+   "supply": "766",
+   "expect": "759502101879"
+  },
+  {
+   "a": "756513",
+   "b": "286041966024",
+   "reserveA": "992",
+   "reserveB": "719442831641",
+   "supply": "562767806542",
+   "expect": "223749827948"
+  },
+  {
+   "a": "3",
+   "b": "314",
+   "reserveA": "664951800228",
+   "reserveB": "5",
+   "supply": "7",
+   "expect": "0"
+  },
+  {
+   "a": "7",
+   "b": "859",
+   "reserveA": "2",
+   "reserveB": "531359",
+   "supply": "956579",
+   "expect": "1546"
+  },
+  {
+   "a": "455167304452",
+   "b": "118",
+   "reserveA": "465293",
+   "reserveB": "581419",
+   "supply": "917906",
+   "expect": "186"
+  },
+  {
+   "a": "8",
+   "b": "550475",
+   "reserveA": "920977",
+   "reserveB": "964258",
+   "supply": "9",
+   "expect": "0"
+  },
+  {
+   "a": "5",
+   "b": "2",
+   "reserveA": "323031",
+   "reserveB": "739966",
+   "supply": "4",
+   "expect": "0"
+  },
+  {
+   "a": "428274628946",
+   "b": "2",
+   "reserveA": "135764739574",
+   "reserveB": "314",
+   "supply": "986091630215",
+   "expect": "6280838409"
+  },
+  {
+   "a": "324576239451",
+   "b": "132311",
+   "reserveA": "724150641035",
+   "reserveB": "899278",
+   "supply": "7",
+   "expect": "1"
+  },
+  {
+   "a": "9",
+   "b": "6",
+   "reserveA": "800898",
+   "reserveB": "5",
+   "supply": "846",
+   "expect": "0"
+  },
+  {
+   "a": "635160",
+   "b": "8",
+   "reserveA": "694579",
+   "reserveB": "239222930295",
+   "supply": "382336086252",
+   "expect": "12"
+  },
+  {
+   "a": "459",
+   "b": "156",
+   "reserveA": "608383",
+   "reserveB": "532256",
+   "supply": "3",
+   "expect": "0"
+  },
+  {
+   "a": "9",
+   "b": "645",
+   "reserveA": "10",
+   "reserveB": "106556914096",
+   "supply": "275",
+   "expect": "0"
+  },
+  {
+   "a": "5",
+   "b": "2",
+   "reserveA": "22681",
+   "reserveB": "883107",
+   "supply": "776221",
+   "expect": "1"
+  },
+  {
+   "a": "734873",
+   "b": "229047",
+   "reserveA": "222498",
+   "reserveB": "951",
+   "supply": "686",
+   "expect": "2265"
+  },
+  {
+   "a": "121718577430",
+   "b": "6",
+   "reserveA": "382028",
+   "reserveB": "570",
+   "supply": "561081",
+   "expect": "5906"
+  },
+  {
+   "a": "29382",
+   "b": "907",
+   "reserveA": "1",
+   "reserveB": "2",
+   "supply": "729461358507",
+   "expect": "330810726082924"
+  },
+  {
+   "a": "41649",
+   "b": "710327",
+   "reserveA": "691717",
+   "reserveB": "97472780574",
+   "supply": "591",
+   "expect": "0"
+  },
+  {
+   "a": "8",
+   "b": "661657",
+   "reserveA": "752026",
+   "reserveB": "532",
+   "supply": "216931",
+   "expect": "2"
+  },
+  {
+   "a": "98281",
+   "b": "693771245139",
+   "reserveA": "687004573016",
+   "reserveB": "814",
+   "supply": "709545300233",
+   "expect": "101505"
+  },
+  {
+   "a": "369621077360",
+   "b": "7",
+   "reserveA": "679",
+   "reserveB": "3",
+   "supply": "3",
+   "expect": "7"
+  },
+  {
+   "a": "4",
+   "b": "421646912394",
+   "reserveA": "793",
+   "reserveB": "4",
+   "supply": "48490",
+   "expect": "244"
+  },
+  {
+   "a": "161",
+   "b": "8",
+   "reserveA": "240192433546",
+   "reserveB": "6",
+   "supply": "889141",
+   "expect": "0"
+  },
+  {
+   "a": "816362688420",
+   "b": "253",
+   "reserveA": "9",
+   "reserveB": "9",
+   "supply": "3",
+   "expect": "84"
+  },
+  {
+   "a": "330",
+   "b": "852103",
+   "reserveA": "446341454154",
+   "reserveB": "6",
+   "supply": "819506668721",
+   "expect": "605"
+  },
+  {
+   "a": "902684732500",
+   "b": "8",
+   "reserveA": "173793256838",
+   "reserveB": "6",
+   "supply": "283133",
+   "expect": "377510"
+  },
+  {
+   "a": "777820",
+   "b": "9",
+   "reserveA": "6",
+   "reserveB": "380473574006",
+   "supply": "9",
+   "expect": "0"
+  },
+  {
+   "a": "231",
+   "b": "6",
+   "reserveA": "376180797268",
+   "reserveB": "4",
+   "supply": "8701603124",
+   "expect": "5"
+  },
+  {
+   "a": "9",
+   "b": "2",
+   "reserveA": "846811",
+   "reserveB": "55180225155",
+   "supply": "421496788021",
+   "expect": "15"
+  },
+  {
+   "a": "636879",
+   "b": "813707",
+   "reserveA": "830171581156",
+   "reserveB": "669",
+   "supply": "987",
+   "expect": "0"
+  },
+  {
+   "a": "9",
+   "b": "4",
+   "reserveA": "994698",
+   "reserveB": "775",
+   "supply": "1",
+   "expect": "0"
+  },
+  {
+   "a": "891",
+   "b": "1",
+   "reserveA": "10",
+   "reserveB": "511158",
+   "supply": "1",
+   "expect": "0"
+  },
+  {
+   "a": "2",
+   "b": "985215",
+   "reserveA": "32978",
+   "reserveB": "926",
+   "supply": "420531",
+   "expect": "25"
+  },
+  {
+   "a": "803116914555",
+   "b": "499402402642",
+   "reserveA": "464",
+   "reserveB": "824198738639",
+   "supply": "70957",
+   "expect": "42994"
+  },
+  {
+   "a": "884752498903",
+   "b": "867511994802",
+   "reserveA": "72",
+   "reserveB": "638725",
+   "supply": "226064987319",
+   "expect": "307039943800531565"
+  },
+  {
+   "a": "262560021912",
+   "b": "8",
+   "reserveA": "265296",
+   "reserveB": "8",
+   "supply": "513074",
+   "expect": "513074"
+  },
+  {
+   "a": "253",
+   "b": "5",
+   "reserveA": "179",
+   "reserveB": "5",
+   "supply": "710",
+   "expect": "710"
+  },
+  {
+   "a": "659859",
+   "b": "14949",
+   "reserveA": "230045345811",
+   "reserveB": "469569224052",
+   "supply": "6",
+   "expect": "0"
+  },
+  {
+   "a": "439176990266",
+   "b": "53",
+   "reserveA": "2",
+   "reserveB": "382029592826",
+   "supply": "821",
+   "expect": "0"
+  },
+  {
+   "a": "617",
+   "b": "704",
+   "reserveA": "631183",
+   "reserveB": "100487110789",
+   "supply": "426800",
+   "expect": "0"
+  },
+  {
+   "a": "10",
+   "b": "470674",
+   "reserveA": "271",
+   "reserveB": "167",
+   "supply": "4",
+   "expect": "0"
+  },
+  {
+   "a": "64170958175",
+   "b": "935257805054",
+   "reserveA": "435",
+   "reserveB": "287",
+   "supply": "4",
+   "expect": "590077776"
+  },
+  {
+   "a": "632577",
+   "b": "371478",
+   "reserveA": "5",
+   "reserveB": "5",
+   "supply": "377",
+   "expect": "28009441"
+  },
+  {
+   "a": "91",
+   "b": "769",
+   "reserveA": "1",
+   "reserveB": "2",
+   "supply": "315200",
+   "expect": "28683200"
+  },
+  {
+   "a": "7",
+   "b": "3",
+   "reserveA": "73",
+   "reserveB": "2",
+   "supply": "45553",
+   "expect": "4368"
+  },
+  {
+   "a": "270284579850",
+   "b": "603",
+   "reserveA": "2",
+   "reserveB": "17097",
+   "supply": "157410897900",
+   "expect": "5551779343"
+  },
+  {
+   "a": "629",
+   "b": "870",
+   "reserveA": "992721",
+   "reserveB": "35414039290",
+   "supply": "2",
+   "expect": "0"
+  }
+ ],
+ "amountsForShares": [
+  {
+   "shares": "538534491207",
+   "reserveA": "645412",
+   "reserveB": "871",
+   "supply": "512",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "79707925294",
+   "reserveA": "5",
+   "reserveB": "5",
+   "supply": "7",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "951",
+   "reserveA": "6",
+   "reserveB": "636282",
+   "supply": "600",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "772242702279",
+   "reserveA": "970580",
+   "reserveB": "259",
+   "supply": "300",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "780652",
+   "reserveA": "9",
+   "reserveB": "707",
+   "supply": "6",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "824852525580",
+   "reserveA": "3",
+   "reserveB": "4",
+   "supply": "396757",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "431762",
+   "reserveA": "879",
+   "reserveB": "877",
+   "supply": "1",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "9",
+   "reserveA": "3",
+   "reserveB": "9",
+   "supply": "479",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "185",
+   "reserveA": "885",
+   "reserveB": "992",
+   "supply": "354348",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "6",
+   "reserveA": "426553619350",
+   "reserveB": "126",
+   "supply": "584464",
+   "expect": [
+    "4378921",
+    "0"
+   ]
+  },
+  {
+   "shares": "5",
+   "reserveA": "638",
+   "reserveB": "558250424904",
+   "supply": "4",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "986633311878",
+   "reserveA": "3",
+   "reserveB": "9",
+   "supply": "725",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "2",
+   "reserveA": "902274",
+   "reserveB": "9",
+   "supply": "529",
+   "expect": [
+    "3411",
+    "0"
+   ]
+  },
+  {
+   "shares": "515",
+   "reserveA": "317",
+   "reserveB": "7",
+   "supply": "13",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "10",
+   "reserveA": "653280623306",
+   "reserveB": "1",
+   "supply": "898",
+   "expect": [
+    "7274839903",
+    "0"
+   ]
+  },
+  {
+   "shares": "828502209008",
+   "reserveA": "10",
+   "reserveB": "994652788950",
+   "supply": "6",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "121328302155",
+   "reserveA": "878456",
+   "reserveB": "757",
+   "supply": "155",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "7",
+   "reserveA": "2",
+   "reserveB": "225512",
+   "supply": "1",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "5",
+   "reserveA": "9",
+   "reserveB": "638",
+   "supply": "132372",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "729",
+   "reserveA": "7",
+   "reserveB": "426",
+   "supply": "512869",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "131910185781",
+   "reserveA": "500514",
+   "reserveB": "6",
+   "supply": "253535435857",
+   "expect": [
+    "260408",
+    "3"
+   ]
+  },
+  {
+   "shares": "582805438692",
+   "reserveA": "250",
+   "reserveB": "731077649495",
+   "supply": "480530834293",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "527957998692",
+   "reserveA": "649",
+   "reserveB": "582",
+   "supply": "240680",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "181",
+   "reserveA": "7",
+   "reserveB": "8",
+   "supply": "782084959946",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "8",
+   "reserveA": "82935086901",
+   "reserveB": "59925",
+   "supply": "305902",
+   "expect": [
+    "2168932",
+    "1"
+   ]
+  },
+  {
+   "shares": "243",
+   "reserveA": "595",
+   "reserveB": "141",
+   "supply": "241",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "3",
+   "reserveA": "10",
+   "reserveB": "449799956960",
+   "supply": "2",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "417751493723",
+   "reserveA": "526307162152",
+   "reserveB": "112",
+   "supply": "267751",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "451787",
+   "reserveA": "494498",
+   "reserveB": "597",
+   "supply": "9",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "10",
+   "reserveA": "636839554820",
+   "reserveB": "993",
+   "supply": "5",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "341",
+   "reserveA": "1",
+   "reserveB": "790",
+   "supply": "329600323588",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "572",
+   "reserveA": "768242",
+   "reserveB": "10",
+   "supply": "197659",
+   "expect": [
+    "2223",
+    "0"
+   ]
+  },
+  {
+   "shares": "204365332230",
+   "reserveA": "2",
+   "reserveB": "70219",
+   "supply": "66643",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "420254",
+   "reserveA": "1",
+   "reserveB": "587",
+   "supply": "3",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "1",
+   "reserveA": "910",
+   "reserveB": "482921490750",
+   "supply": "8",
+   "expect": [
+    "113",
+    "60365186343"
+   ]
+  },
+  {
+   "shares": "48571",
+   "reserveA": "192013717372",
+   "reserveB": "382",
+   "supply": "264820052889",
+   "expect": [
+    "35217",
+    "0"
+   ]
+  },
+  {
+   "shares": "111929",
+   "reserveA": "411647",
+   "reserveB": "706204660192",
+   "supply": "605",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "962",
+   "reserveA": "100469",
+   "reserveB": "674967",
+   "supply": "328458",
+   "expect": [
+    "294",
+    "1976"
+   ]
+  },
+  {
+   "shares": "231",
+   "reserveA": "10",
+   "reserveB": "543390",
+   "supply": "130",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "361139",
+   "reserveA": "762406304592",
+   "reserveB": "10",
+   "supply": "935935476191",
+   "expect": [
+    "294181",
+    "0"
+   ]
+  },
+  {
+   "shares": "912308",
+   "reserveA": "546",
+   "reserveB": "139761",
+   "supply": "845782960074",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "3",
+   "reserveA": "743",
+   "reserveB": "10",
+   "supply": "250232169228",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "620",
+   "reserveA": "212787",
+   "reserveB": "210902697926",
+   "supply": "6",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "720752799172",
+   "reserveA": "4",
+   "reserveB": "18504113414",
+   "supply": "661",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "3",
+   "reserveA": "3",
+   "reserveB": "612",
+   "supply": "757043",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "174388",
+   "reserveA": "351",
+   "reserveB": "996",
+   "supply": "462487",
+   "expect": [
+    "132",
+    "375"
+   ]
+  },
+  {
+   "shares": "906150",
+   "reserveA": "327",
+   "reserveB": "40",
+   "supply": "668312",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "183",
+   "reserveA": "1",
+   "reserveB": "10",
+   "supply": "347102543100",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "1",
+   "reserveA": "74",
+   "reserveB": "755338672311",
+   "supply": "407824789846",
+   "expect": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "shares": "3",
+   "reserveA": "950",
+   "reserveB": "250547007867",
+   "supply": "990803040983",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "944567670913",
+   "reserveA": "354790565450",
+   "reserveB": "8",
+   "supply": "729089620786",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "10",
+   "reserveA": "190675",
+   "reserveB": "648207718732",
+   "supply": "549",
+   "expect": [
+    "3473",
+    "11807062271"
+   ]
+  },
+  {
+   "shares": "296",
+   "reserveA": "254872",
+   "reserveB": "7",
+   "supply": "7",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "357",
+   "reserveA": "1",
+   "reserveB": "4",
+   "supply": "475689",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "439002432611",
+   "reserveA": "32370",
+   "reserveB": "829",
+   "supply": "156",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "626888",
+   "reserveA": "7",
+   "reserveB": "3",
+   "supply": "271",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "961",
+   "reserveA": "10",
+   "reserveB": "577330797067",
+   "supply": "899326",
+   "expect": [
+    "0",
+    "616923002"
+   ]
+  },
+  {
+   "shares": "10",
+   "reserveA": "603713",
+   "reserveB": "976416",
+   "supply": "322",
+   "expect": [
+    "18748",
+    "30323"
+   ]
+  },
+  {
+   "shares": "684021805721",
+   "reserveA": "733963",
+   "reserveB": "928678",
+   "supply": "1",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "7",
+   "reserveA": "338",
+   "reserveB": "126010",
+   "supply": "615",
+   "expect": [
+    "3",
+    "1434"
+   ]
+  },
+  {
+   "shares": "6",
+   "reserveA": "388048",
+   "reserveB": "828",
+   "supply": "102166986826",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "576",
+   "reserveA": "378744757061",
+   "reserveB": "990886217788",
+   "supply": "33",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "5",
+   "reserveA": "5",
+   "reserveB": "546",
+   "supply": "90606620845",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "942828782679",
+   "reserveA": "770180",
+   "reserveB": "543",
+   "supply": "19",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "428",
+   "reserveA": "496533819906",
+   "reserveB": "806",
+   "supply": "169091",
+   "expect": [
+    "1256817186",
+    "2"
+   ]
+  },
+  {
+   "shares": "445844903106",
+   "reserveA": "664",
+   "reserveB": "645499148793",
+   "supply": "521792",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "137",
+   "reserveA": "699",
+   "reserveB": "3",
+   "supply": "374",
+   "expect": [
+    "256",
+    "1"
+   ]
+  },
+  {
+   "shares": "378446",
+   "reserveA": "3",
+   "reserveB": "7",
+   "supply": "4",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "867874",
+   "reserveA": "8",
+   "reserveB": "203621",
+   "supply": "324201980849",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "595593243257",
+   "reserveA": "516748",
+   "reserveB": "51",
+   "supply": "6",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "516225",
+   "reserveA": "766760016825",
+   "reserveB": "348198136482",
+   "supply": "1",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "1",
+   "reserveA": "8",
+   "reserveB": "359051885117",
+   "supply": "745109113823",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "325426",
+   "reserveA": "663",
+   "reserveB": "6",
+   "supply": "769303996441",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "805721559854",
+   "reserveA": "7",
+   "reserveB": "10",
+   "supply": "333792",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "821",
+   "reserveA": "275",
+   "reserveB": "580",
+   "supply": "111049084270",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "19",
+   "reserveA": "837",
+   "reserveB": "7",
+   "supply": "125",
+   "expect": [
+    "127",
+    "1"
+   ]
+  },
+  {
+   "shares": "269",
+   "reserveA": "6",
+   "reserveB": "935530",
+   "supply": "9",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "806",
+   "reserveA": "965704093731",
+   "reserveB": "908494137104",
+   "supply": "6",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "732663",
+   "reserveA": "217822",
+   "reserveB": "460",
+   "supply": "264672",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "902",
+   "reserveA": "103944",
+   "reserveB": "3",
+   "supply": "834",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "133889",
+   "reserveA": "319517508882",
+   "reserveB": "641",
+   "supply": "2",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "64363",
+   "reserveA": "356928",
+   "reserveB": "7",
+   "supply": "935",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "582",
+   "reserveA": "203762562277",
+   "reserveB": "832532",
+   "supply": "733",
+   "expect": [
+    "161786918479",
+    "661028"
+   ]
+  },
+  {
+   "shares": "1",
+   "reserveA": "6",
+   "reserveB": "100105",
+   "supply": "449092",
+   "expect": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "shares": "10",
+   "reserveA": "379187942862",
+   "reserveB": "7",
+   "supply": "276",
+   "expect": [
+    "13738693581",
+    "0"
+   ]
+  },
+  {
+   "shares": "706103640128",
+   "reserveA": "5",
+   "reserveB": "2",
+   "supply": "118361570675",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "942664",
+   "reserveA": "525",
+   "reserveB": "930",
+   "supply": "623452",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "590",
+   "reserveA": "749618465454",
+   "reserveB": "3",
+   "supply": "2",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "346263336004",
+   "reserveA": "14",
+   "reserveB": "805760478778",
+   "supply": "5",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "6",
+   "reserveA": "392501",
+   "reserveB": "510290452157",
+   "supply": "118226",
+   "expect": [
+    "19",
+    "25897372"
+   ]
+  },
+  {
+   "shares": "2",
+   "reserveA": "808729187759",
+   "reserveB": "559559",
+   "supply": "601514",
+   "expect": [
+    "2688978",
+    "1"
+   ]
+  },
+  {
+   "shares": "274",
+   "reserveA": "187033",
+   "reserveB": "561180",
+   "supply": "994",
+   "expect": [
+    "51556",
+    "154691"
+   ]
+  },
+  {
+   "shares": "907160119515",
+   "reserveA": "406774",
+   "reserveB": "442",
+   "supply": "569528056109",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "157720",
+   "reserveA": "2",
+   "reserveB": "617192",
+   "supply": "627",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "168",
+   "reserveA": "380071884286",
+   "reserveB": "10",
+   "supply": "542644796407",
+   "expect": [
+    "117",
+    "0"
+   ]
+  },
+  {
+   "shares": "914754459247",
+   "reserveA": "220239454695",
+   "reserveB": "574537190759",
+   "supply": "144878194109",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "141159972261",
+   "reserveA": "290643",
+   "reserveB": "750498",
+   "supply": "1",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "2",
+   "reserveA": "524892",
+   "reserveB": "587",
+   "supply": "940",
+   "expect": [
+    "1116",
+    "1"
+   ]
+  },
+  {
+   "shares": "641176547709",
+   "reserveA": "292428571170",
+   "reserveB": "333",
+   "supply": "9",
+   "expect": "InsufficientLiquidity"
+  },
+  {
+   "shares": "4",
+   "reserveA": "192408485451",
+   "reserveB": "711697834307",
+   "supply": "459742584066",
+   "expect": [
+    "1",
+    "6"
+   ]
+  }
+ ]
+}
