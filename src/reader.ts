@@ -16,6 +16,9 @@ const READ_SOURCE = "GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWHF";
 
 type Simulator = Pick<rpc.Server, "simulateTransaction">;
 
+/** What the views need from a reader, so tests and other transports can stand in. */
+export type Calls = Pick<Reader, "call">;
+
 /** Calls contract functions through simulation, nothing is signed or sent. */
 export class Reader {
   constructor(

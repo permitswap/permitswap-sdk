@@ -1,6 +1,13 @@
 import { Address, nativeToScVal } from "@stellar/stellar-sdk";
-import { getAmountOut, priceImpactBps } from "./math.js";
-import type { Reader } from "./reader.js";
+import {
+  amountsForShares,
+  getAmountOut,
+  initialShares,
+  optimalAmounts,
+  priceImpactBps,
+  sharesForDeposit,
+} from "./math.js";
+import type { Calls } from "./reader.js";
 
 export interface PoolConfig {
   tokenA: string;
@@ -27,7 +34,7 @@ function bigint(v: unknown, what: string): bigint {
   return v;
 }
 
-export async function poolConfig(r: Reader, pool: string): Promise<PoolConfig> {
+export async function poolConfig(r: Calls, pool: string): Promise<PoolConfig> {
   const c = (await r.call(pool, "config")) as Record<string, unknown>;
   return {
     tokenA: String(c["token_a"]),
@@ -39,21 +46,21 @@ export async function poolConfig(r: Reader, pool: string): Promise<PoolConfig> {
 }
 
 /** The pool's live token balances. These are the reserves the pool prices off. */
-export async function poolReserves(r: Reader, pool: string): Promise<[bigint, bigint]> {
+export async function poolReserves(r: Calls, pool: string): Promise<[bigint, bigint]> {
   const v = (await r.call(pool, "reserves")) as unknown[];
   return [bigint(v[0], "reserve a"), bigint(v[1], "reserve b")];
 }
 
-export async function lpSupply(r: Reader, lpToken: string): Promise<bigint> {
+export async function lpSupply(r: Calls, lpToken: string): Promise<bigint> {
   return bigint(await r.call(lpToken, "total_supply"), "total supply");
 }
 
-export async function lpBalance(r: Reader, lpToken: string, owner: string): Promise<bigint> {
+export async function lpBalance(r: Calls, lpToken: string, owner: string): Promise<bigint> {
   return bigint(await r.call(lpToken, "balance", [addr(owner)]), "balance");
 }
 
 /** False while a new pool is still waiting for the issuer to authorize it. */
-export async function poolCleared(r: Reader, hook: string, pool: string): Promise<boolean> {
+export async function poolCleared(r: Calls, hook: string, pool: string): Promise<boolean> {
   return (await r.call(hook, "pool_cleared", [addr(pool)])) === true;
 }
 
@@ -62,7 +69,7 @@ export async function poolCleared(r: Reader, hook: string, pool: string): Promis
  * base fee, a hook that overrides the fee per swap can charge something else.
  */
 export async function quoteSwap(
-  r: Reader,
+  r: Calls,
   pool: string,
   tokenIn: string,
   amountIn: bigint,
@@ -86,7 +93,7 @@ export async function quoteSwap(
 }
 
 export async function getPool(
-  r: Reader,
+  r: Calls,
   factory: string,
   tokenA: string,
   tokenB: string,
@@ -97,16 +104,55 @@ export async function getPool(
   return typeof v === "string" ? v : undefined;
 }
 
-export async function poolCount(r: Reader, factory: string): Promise<number> {
+export async function poolCount(r: Calls, factory: string): Promise<number> {
   return Number(await r.call(factory, "pool_count"));
 }
 
 export async function listPools(
-  r: Reader,
+  r: Calls,
   factory: string,
   start = 0,
   limit = 50,
 ): Promise<string[]> {
   const v = (await r.call(factory, "pools", [u32(start), u32(limit)])) as unknown[];
   return v.map(String);
+}
+
+export interface AddLiquidityQuote {
+  amountA: bigint;
+  amountB: bigint;
+  shares: bigint;
+}
+
+/** What a deposit will really take and mint, given the pool as it is now. */
+export async function quoteAddLiquidity(
+  r: Calls,
+  pool: string,
+  desiredA: bigint,
+  desiredB: bigint,
+): Promise<AddLiquidityQuote> {
+  const cfg = await poolConfig(r, pool);
+  const supply = await lpSupply(r, cfg.lpToken);
+  if (supply === 0n) {
+    return { amountA: desiredA, amountB: desiredB, shares: initialShares(desiredA, desiredB) };
+  }
+  const [ra, rb] = await poolReserves(r, pool);
+  const [amountA, amountB] = optimalAmounts(desiredA, desiredB, ra, rb);
+  return { amountA, amountB, shares: sharesForDeposit(amountA, amountB, ra, rb, supply) };
+}
+
+export interface RemoveLiquidityQuote {
+  amountA: bigint;
+  amountB: bigint;
+}
+
+export async function quoteRemoveLiquidity(
+  r: Calls,
+  pool: string,
+  shares: bigint,
+): Promise<RemoveLiquidityQuote> {
+  const cfg = await poolConfig(r, pool);
+  const [ra, rb] = await poolReserves(r, pool);
+  const [amountA, amountB] = amountsForShares(shares, ra, rb, await lpSupply(r, cfg.lpToken));
+  return { amountA, amountB };
 }
