@@ -2,9 +2,11 @@ import {
   BASE_FEE,
   Contract,
   Keypair,
+  Operation,
   TransactionBuilder,
   rpc,
   scValToNative,
+  type Asset,
   type Transaction,
   type xdr,
 } from "@stellar/stellar-sdk";
@@ -108,12 +110,34 @@ export class Invoker {
   }
 
   async invoke(contractId: string, method: string, args: xdr.ScVal[] = []): Promise<InvokeResult> {
+    return this.invokeOperation(new Contract(contractId).call(method, ...args));
+  }
+
+  /** Deploys the Stellar Asset Contract for a classic asset. It fails if one already exists. */
+  async deployAssetContract(asset: Asset): Promise<InvokeResult> {
+    return this.invokeOperation(Operation.createStellarAssetContract({ asset }));
+  }
+
+  /** Sends classic operations in one transaction, nothing to simulate. */
+  async submit(...ops: xdr.Operation[]): Promise<InvokeResult> {
+    const account = await this.server.getAccount(this.signer.publicKey);
+    const builder = new TransactionBuilder(account, {
+      fee: BASE_FEE,
+      networkPassphrase: this.passphrase,
+    });
+    for (const op of ops) builder.addOperation(op);
+    const tx = builder.setTimeout(this.timeoutSeconds).build();
+    return this.send(await this.signer.sign(tx));
+  }
+
+  /** Simulates, signs and sends a single Soroban operation, for the ones that are not a plain contract call. */
+  async invokeOperation(op: xdr.Operation): Promise<InvokeResult> {
     const account = await this.server.getAccount(this.signer.publicKey);
     const tx = new TransactionBuilder(account, {
       fee: BASE_FEE,
       networkPassphrase: this.passphrase,
     })
-      .addOperation(new Contract(contractId).call(method, ...args))
+      .addOperation(op)
       .setTimeout(this.timeoutSeconds)
       .build();
 
@@ -123,8 +147,10 @@ export class Invoker {
     }
 
     const prepared = rpc.assembleTransaction(tx, sim).build();
-    const signed = await this.signer.sign(prepared);
+    return this.send(await this.signer.sign(prepared));
+  }
 
+  private async send(signed: Transaction): Promise<InvokeResult> {
     const sent = await this.server.sendTransaction(signed);
     if (sent.status === "ERROR") {
       throw new Error(`the network rejected the transaction (${sent.hash})`);
