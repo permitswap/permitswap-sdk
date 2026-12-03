@@ -16,13 +16,21 @@ const USD = cid();
 const HOOK = cid();
 
 // per token, who the issuer has authorized
-function world(cleared: Record<string, string[]>, poolIsCleared = true, hookHasView = true) {
+function world(
+  cleared: Record<string, string[]>,
+  poolIsCleared = true,
+  hookHasView = true,
+  noTrustline: string[] = [],
+) {
   return {
     async call(contract: string, method: string, args: xdr.ScVal[] = []) {
       if (method === "config") {
         return { token_a: RWA, token_b: USD, lp_token: cid(), hook: HOOK, fee_bps: 30 };
       }
       if (method === "authorized") {
+        const who = String(scValToNative(args[0]!));
+        // what the asset contract does for an account that never opened a trustline
+        if (noTrustline.includes(who)) throw new Error("HostError: Error(Contract, #13)");
         return (cleared[contract] ?? []).includes(String(scValToNative(args[0]!)));
       }
       if (method === "pool_cleared") {
@@ -115,5 +123,39 @@ describe("liquidity and shares", () => {
     expect(d.ok).toBe(false);
     expect(d.problems[0]?.message).toContain("recipient");
     expect((await diagnoseLpTransfer(r as never, POOL, { from: alice, to: alice })).ok).toBe(true);
+  });
+});
+
+describe("a wallet with no trustline", () => {
+  it("is reported as a problem instead of throwing", async () => {
+    const bob = acct();
+    const fresh = acct();
+    const r = world({ [USD]: [bob], [RWA]: [bob] }, true, true, [fresh]);
+    const d = await diagnoseSwap(r as never, POOL, { sender: fresh, recipient: bob, tokenIn: USD });
+    expect(d.ok).toBe(false);
+    expect(d.problems).toHaveLength(1);
+    expect(d.problems[0]).toMatchObject({ code: "NO_TRUSTLINE", address: fresh, token: USD });
+    expect(d.problems[0]!.message).toContain("no trustline");
+  });
+
+  it("is reported once per asset for a deposit", async () => {
+    const fresh = acct();
+    const r = world({}, true, true, [fresh]);
+    const d = await diagnoseAddLiquidity(r as never, POOL, { provider: fresh, lpRecipient: fresh });
+    expect(d.problems.filter((p) => p.code === "NO_TRUSTLINE")).toHaveLength(4);
+  });
+
+  it("still throws for errors that are not a missing trustline", async () => {
+    const bob = acct();
+    const r = world({});
+    const broken = {
+      call: async (c: string, m: string, a?: xdr.ScVal[]) => {
+        if (m === "authorized") throw new Error("HostError: Error(Contract, #10)");
+        return r.call(c, m, a);
+      },
+    };
+    await expect(
+      diagnoseSwap(broken as never, POOL, { sender: bob, recipient: bob, tokenIn: USD }),
+    ).rejects.toThrow();
   });
 });

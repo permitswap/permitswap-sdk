@@ -1,4 +1,5 @@
 import { Address } from "@stellar/stellar-sdk";
+import { PermitswapError, parseContractError } from "./errors.js";
 import type { Calls } from "./reader.js";
 import { poolCleared, poolConfig } from "./views.js";
 
@@ -6,6 +7,7 @@ export type ProblemCode =
   | "UNKNOWN_TOKEN"
   | "SENDER_NOT_AUTHORIZED"
   | "RECIPIENT_NOT_AUTHORIZED"
+  | "NO_TRUSTLINE"
   | "POOL_NOT_CLEARED";
 
 export interface Problem {
@@ -25,6 +27,14 @@ export interface Diagnosis {
 /** Whether the asset issuer has authorized this address, read from the Stellar Asset Contract. */
 export async function isAuthorized(r: Calls, token: string, who: string): Promise<boolean> {
   return (await r.call(token, "authorized", [new Address(who).toScVal()])) === true;
+}
+
+// the asset contract reverts with this for a classic account that has no trustline to the asset
+const TRUSTLINE_MISSING = 13;
+
+function missingTrustline(e: unknown): boolean {
+  const code = e instanceof PermitswapError ? e.code : parseContractError(e)?.code;
+  return code === TRUSTLINE_MISSING;
 }
 
 async function pending(r: Calls, hook: string, pool: string): Promise<Problem[]> {
@@ -59,7 +69,20 @@ async function check(
 ): Promise<Problem[]> {
   const out: Problem[] = [];
   for (const token of tokens) {
-    if (!(await isAuthorized(r, token, who))) {
+    let authorized: boolean;
+    try {
+      authorized = await isAuthorized(r, token, who);
+    } catch (e) {
+      if (!missingTrustline(e)) throw e;
+      out.push({
+        code: "NO_TRUSTLINE",
+        address: who,
+        token,
+        message: `The ${role} has no trustline for ${token}, so it cannot hold the asset.`,
+      });
+      continue;
+    }
+    if (!authorized) {
       out.push({
         code,
         address: who,

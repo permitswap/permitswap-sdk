@@ -56,7 +56,7 @@ const check = await diagnoseSwap(reader, POOL, { sender, recipient, tokenIn });
 if (!check.ok) check.problems.forEach((p) => console.log(p.code, p.message));
 ```
 
-The checks mirror the `sac-auth-hook` policy. The chain has the last word, and a pool with a different hook may apply other rules.
+A wallet that never opened a trustline to the asset is reported as `NO_TRUSTLINE`, the asset contract would revert for it. The checks mirror the `sac-auth-hook` policy. The chain has the last word, and a pool with a different hook may apply other rules.
 
 ## Errors
 
