@@ -17,7 +17,7 @@ const READ_SOURCE = "GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWHF";
 type Simulator = Pick<rpc.Server, "simulateTransaction">;
 
 /** What the views need from a reader, so tests and other transports can stand in. */
-export type Calls = Pick<Reader, "call">;
+export type Calls = { call(contractId: string, method: string, args?: xdr.ScVal[]): Promise<unknown> };
 
 /** Calls contract functions through simulation, nothing is signed or sent. */
 export class Reader {
@@ -54,5 +54,38 @@ export class Reader {
     }
     const retval = sim.result?.retval;
     return retval ? scValToNative(retval) : undefined;
+  }
+}
+
+/**
+ * Wraps a Calls-compatible reader with TTL-based caching.
+ * Calls with the same contractId, method and arg count return the cached
+ * value until the TTL expires. Use invalidate() to clear early.
+ */
+export class CachedReader implements Calls {
+  private readonly cache = new Map<string, { value: unknown; expiresAt: number }>();
+
+  constructor(
+    private readonly inner: Calls,
+    private readonly ttlMs = 10_000,
+  ) {}
+
+  async call(contractId: string, method: string, args: xdr.ScVal[] = []): Promise<unknown> {
+    const key = `${contractId}:${method}:${args.length}`;
+    const hit = this.cache.get(key);
+    if (hit && Date.now() < hit.expiresAt) return hit.value;
+    const value = await this.inner.call(contractId, method, args);
+    this.cache.set(key, { value, expiresAt: Date.now() + this.ttlMs });
+    return value;
+  }
+
+  invalidate(contractId?: string): void {
+    if (!contractId) {
+      this.cache.clear();
+      return;
+    }
+    for (const key of this.cache.keys()) {
+      if (key.startsWith(contractId)) this.cache.delete(key);
+    }
   }
 }
