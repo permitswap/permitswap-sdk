@@ -10,7 +10,7 @@ import {
   type Transaction,
   type xdr,
 } from "@stellar/stellar-sdk";
-import { classifyError, type KnownContracts } from "./errors.js";
+import { classifyError, ConfirmationTimeoutError, type KnownContracts } from "./errors.js";
 import type { NetworkConfig } from "./network.js";
 
 /** Signs transactions. Wrap a keypair, or a wallet through `xdrSigner`. */
@@ -64,6 +64,8 @@ export interface InvokerOptions {
   pollAttempts?: number;
   /** seconds the transaction stays valid */
   timeoutSeconds?: number;
+  /** how many times to retry when the network says TRY_AGAIN_LATER, default 3 */
+  retryAttempts?: number;
 }
 
 /**
@@ -75,6 +77,7 @@ export interface InvokerOptions {
 export class Invoker {
   private readonly pollAttempts: number;
   private readonly timeoutSeconds: number;
+  private readonly retryAttempts: number;
 
   constructor(
     private readonly server: ServerLike,
@@ -85,6 +88,7 @@ export class Invoker {
   ) {
     this.pollAttempts = options.pollAttempts ?? 30;
     this.timeoutSeconds = options.timeoutSeconds ?? 60;
+    this.retryAttempts = options.retryAttempts ?? 3;
   }
 
   static forNetwork(
@@ -105,7 +109,11 @@ export class Invoker {
       this.passphrase,
       this.signer,
       { ...this.known, ...known },
-      { pollAttempts: this.pollAttempts, timeoutSeconds: this.timeoutSeconds },
+      {
+        pollAttempts: this.pollAttempts,
+        timeoutSeconds: this.timeoutSeconds,
+        retryAttempts: this.retryAttempts,
+      },
     );
   }
 
@@ -157,12 +165,35 @@ export class Invoker {
   }
 
   private async send(signed: Transaction): Promise<InvokeResult> {
-    const sent = await this.server.sendTransaction(signed);
+    let sent = await this.server.sendTransaction(signed);
+
+    // The network may be temporarily overloaded; retry with backoff
+    if (sent.status === "TRY_AGAIN_LATER") {
+      let attempts = 0;
+      while (sent.status === "TRY_AGAIN_LATER" && attempts < this.retryAttempts) {
+        await new Promise((r) => setTimeout(r, 1_000 * Math.pow(2, attempts)));
+        attempts++;
+        sent = await this.server.sendTransaction(signed);
+      }
+      if (sent.status === "TRY_AGAIN_LATER") {
+        throw new Error(
+          `network still busy after ${this.retryAttempts} retries (${sent.hash})`,
+        );
+      }
+    }
+
     if (sent.status === "ERROR") {
       throw new Error(`the network rejected the transaction (${sent.hash})`);
     }
 
-    const done = await this.server.pollTransaction(sent.hash, { attempts: this.pollAttempts });
+    let done: Awaited<ReturnType<typeof this.server.pollTransaction>>;
+    try {
+      done = await this.server.pollTransaction(sent.hash, { attempts: this.pollAttempts });
+    } catch (e) {
+      // pollTransaction throws when it exhausts attempts without a result
+      throw new ConfirmationTimeoutError(sent.hash, this.pollAttempts);
+    }
+
     if (done.status !== rpc.Api.GetTransactionStatus.SUCCESS) {
       throw new Error(`transaction ${sent.hash} ended as ${done.status}`);
     }

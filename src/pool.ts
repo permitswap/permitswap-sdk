@@ -97,6 +97,20 @@ export class PoolClient {
     return { hash: res.hash, amountA: out.a, amountB: out.b };
   }
 
+  /** Transfers LP shares from the signer to `to`. */
+  async transferLpShares(
+    to: string,
+    shares: bigint,
+  ): Promise<{ hash: string }> {
+    const cfg = await this.config();
+    const res = await this.invoker.invoke(cfg.lpToken, "transfer", [
+      addr(this.me),
+      addr(to),
+      i128(shares),
+    ]);
+    return { hash: res.hash };
+  }
+
   config() {
     return poolConfig(this.reader, this.poolId);
   }

@@ -165,6 +165,16 @@ export class PermitswapError extends Error {
 
 export type KnownContracts = Partial<Record<ContractName, string>>;
 
+export class ConfirmationTimeoutError extends Error {
+  constructor(
+    readonly hash: string,
+    readonly attempts: number,
+  ) {
+    super(`Transaction ${hash} was not confirmed after ${attempts} attempts`);
+    this.name = "ConfirmationTimeoutError";
+  }
+}
+
 /**
  * Turns a failed simulation or transaction into a typed error. If the
  * diagnostics name the failing contract and it is one of `known`, the result
