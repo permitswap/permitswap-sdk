@@ -156,3 +156,32 @@ export async function quoteRemoveLiquidity(
   const [amountA, amountB] = amountsForShares(shares, ra, rb, await lpSupply(r, cfg.lpToken));
   return { amountA, amountB };
 }
+
+export interface SpotPrice {
+  /** Units of tokenB per one unit of tokenA, scaled to 7 decimal places as a string. */
+  aToB: string;
+  /** Units of tokenA per one unit of tokenB, scaled to 7 decimal places as a string. */
+  bToA: string;
+  reserveA: bigint;
+  reserveB: bigint;
+}
+
+/**
+ * Returns the pool's current spot price from live reserves.
+ * Does not account for fees or price impact.
+ * Pass decimalsA/decimalsB (default 7) to get a human-readable ratio.
+ */
+export async function spotPrice(
+  r: Calls,
+  pool: string,
+  decimalsA = 7,
+  decimalsB = 7,
+): Promise<SpotPrice> {
+  const [ra, rb] = await poolReserves(r, pool);
+  const SCALE = 10_000_000n; // 7 decimal places of precision
+  const scaleA = BigInt(10 ** decimalsA);
+  const scaleB = BigInt(10 ** decimalsB);
+  const aToB = ra > 0n ? ((rb * scaleA * SCALE) / (ra * scaleB)).toString() : "0";
+  const bToA = rb > 0n ? ((ra * scaleB * SCALE) / (rb * scaleA)).toString() : "0";
+  return { aToB, bToA, reserveA: ra, reserveB: rb };
+}
