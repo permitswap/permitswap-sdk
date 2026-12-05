@@ -15,7 +15,7 @@ pnpm install
 pnpm build
 ```
 
-It needs `@stellar/stellar-sdk` 17 and Node 20 or newer.
+It needs `@stellar/stellar-sdk` 17 and Node 20 or newer. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full development guide.
 
 ## The pieces
 
