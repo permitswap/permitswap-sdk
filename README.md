@@ -47,6 +47,17 @@ Every `PoolClient` call takes a fresh quote and sets the on-chain minimum from y
 
 A quote assumes the pool's base fee. A hook that changes the fee per swap can charge something else, so treat the quote as an estimate and rely on the slippage floor.
 
+## Reading a liquidity position
+
+```ts
+const cfg = await poolConfig(reader, POOL);
+const shares = await lpBalance(reader, cfg.lpToken, OWNER);
+const supply = await lpSupply(reader, cfg.lpToken);
+const quote = await quoteRemoveLiquidity(reader, POOL, shares);
+```
+
+This shows the LP shares owned, the percentage of the pool, and the token amounts they redeem for. See [examples/position.ts](examples/position.ts).
+
 ## Finding out why something would fail
 
 Regulated pools refuse addresses the issuer has not authorized. The pre-flight reads the issuer's list through the asset contracts and returns every reason a swap, deposit, withdrawal or share transfer would be turned away, including a new pool that is still waiting for the issuer to authorize it.
