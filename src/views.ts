@@ -118,6 +118,23 @@ export async function listPools(
   return v.map(String);
 }
 
+export async function listAllPools(
+  r: Calls,
+  factory: string,
+  pageSize = 50,
+): Promise<string[]> {
+  const all: string[] = [];
+  let start = 0;
+  while (true) {
+    const page = await listPools(r, factory, start, pageSize);
+    if (page.length === 0) break;
+    all.push(...page);
+    if (page.length < pageSize) break;
+    start += page.length;
+  }
+  return all;
+}
+
 export interface AddLiquidityQuote {
   amountA: bigint;
   amountB: bigint;

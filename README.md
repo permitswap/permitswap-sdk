@@ -25,6 +25,7 @@ It needs `@stellar/stellar-sdk` 17 and Node 20 or newer.
 | Know what a trade or deposit gives | `quoteSwap`, `quoteAddLiquidity`, `quoteRemoveLiquidity`, `math.ts` |
 | Swap and move liquidity | `PoolClient` with an `Invoker` |
 | Create and find pools | `FactoryClient` |
+| List all pools from a factory | `listAllPools` |
 | Check a swap would be allowed | `diagnoseSwap`, `diagnoseAddLiquidity`, `diagnoseRemoveLiquidity`, `diagnoseLpTransfer` |
 | Choose between pools or hop through a middle token | `Router` |
 | Sign with a key or a wallet | `keypairSigner`, `xdrSigner` |
@@ -46,6 +47,15 @@ const { amountOut } = await pool.swap({ tokenIn: USDC_SAC, amountIn: 100n * 10_0
 Every `PoolClient` call takes a fresh quote and sets the on-chain minimum from your slippage, so the contract refuses the trade if the price has moved further than you allowed. Pass `minOut` to set the floor yourself. See [examples/quote-and-swap.ts](examples/quote-and-swap.ts).
 
 A quote assumes the pool's base fee. A hook that changes the fee per swap can charge something else, so treat the quote as an estimate and rely on the slippage floor.
+
+## Discovering pools
+
+```ts
+const reader = Reader.forNetwork(TESTNET);
+const allPools = await listAllPools(reader, FACTORY);
+```
+
+This fetches all pools from a factory, paging through them automatically. See [src/views.ts](src/views.ts).
 
 ## Finding out why something would fail
 
